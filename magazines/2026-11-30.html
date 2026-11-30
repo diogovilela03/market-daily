@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #ffffff;
+    color: #1a2332;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid #003366;
+    padding: 32px 0 20px;
+  }
+  .masthead h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #003366;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+  .masthead .date {
+    font-size: 13px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 6px;
+  }
+  .masthead-divider {
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+    margin-top: 20px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: #f1f5f9;
+    padding: 12px 0;
+    width: 100%;
+  }
+  .snapshot-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    align-items: center;
+    padding: 0 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #1a2332;
+    white-space: nowrap;
+    padding: 0 10px;
+  }
+  .chip-sep {
+    color: #9ca3af;
+    font-size: 12px;
+  }
+  .chip .pos { color: #16a34a; }
+  .chip .neg { color: #dc2626; }
+  .chip .na  { color: #6b7280; }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: #374151;
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid #003366;
+    padding-left: 16px;
+    line-height: 1.7;
+  }
+
+  /* SECTIONS */
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #003366;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 10px;
+  }
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: #374151;
+    line-height: 1.8;
+  }
+  .section-body ul {
+    padding-left: 20px;
+    margin-top: 6px;
+  }
+  .section-body li {
+    margin-bottom: 4px;
+  }
+  .section-divider {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 28px 0;
+  }
+
+  /* WATCH BADGE */
+  .watch-badge {
+    display: inline-block;
+    background: #fef3c7;
+    color: #b45309;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 6px;
+  }
+
+  /* EARNINGS TABLE */
+  .earnings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 10px;
+  }
+  .earnings-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #1a2332;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    background: #f1f5f9;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .earnings-table td {
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+  }
+  .earnings-table tr:hover td { background: #f9fafb; }
+
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+
+  /* FOOTER */
+  .footer {
+    background: #f1f5f9;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer span {
+    font-size: 12px;
+    font-weight: 400;
+  }
+  .footer .foot-brand { color: #6b7280; }
+  .footer .foot-disc  { color: #9ca3af; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <h1>MARKET QUICK TAKE</h1>
+    <div class="date">Monday, 30 November 2026</div>
+    <hr class="masthead-divider">
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <span class="chip">SPY · $728.32 · <span class="pos">+1.62%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">QQQ · $650.99 · <span class="pos">+2.69%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">IWM · $273.79 · <span class="pos">+1.83%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">VIX · <span class="na">N/A</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">US10Y · 4.85% · <span class="neg">-6bp</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">US2Y · 4.61% · <span class="neg">-2bp</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">EUR/USD · 1.0918</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">GOLD · $3,658.65</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">WTI · $82.24</span>
+  </div>
+</div>
+
+<!-- EDITOR'S BRIEF -->
+<div class="container">
+  <p class="editors-brief">Post-Thanksgiving risk appetite surged on Black Friday as equities posted sweeping gains across all capitalisations, powered by a historic semiconductor rally that pushed QQQ up 2.69% in a holiday-shortened session. With gold trading near all-time highs and the yield curve gently steepening, markets appear to be pricing a soft-landing scenario while retaining a cautious hedge against macro uncertainty heading into a dense December earnings week.</p>
+
+  <!-- SECTION 1: MARKET DRIVERS -->
+  <span class="section-label">Section 1</span>
+  <div class="section-title">Market Drivers</div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Semiconductor surge dominates.</strong> SOXL (3× Semiconductor ETF) surged +15.17% and SanDisk (SNDK) climbed +15.96%, while Intel (INTC) added +5.38% — collectively signalling renewed conviction in AI-linked chip demand ahead of key tech earnings.</li>
+      <li><strong>Broad breadth, not just mega-cap.</strong> Small-caps (IWM +1.83%) nearly matched large-caps (SPY +1.62%), pointing to genuine risk appetite rather than a narrow momentum trade. All three major index proxies closed well above their prior closes.</li>
+      <li><strong>Holiday thin-volume amplification.</strong> Black Friday saw an abbreviated NYSE session; below-average volumes can exaggerate intraday moves, warranting some caution in reading the magnitude of Friday's gains as a durable signal.</li>
+      <li><strong>Gold and equities rallying together.</strong> Gold at $3,658/oz near historic highs even as equities soar points to a dual risk-on / safe-haven dynamic — consistent with ongoing central bank accumulation and geopolitical hedging activity.</li>
+    </ul>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2: MACRO -->
+  <span class="section-label">Section 2</span>
+  <div class="section-title">Macro</div>
+  <div class="section-body">
+    <p>The Federal Reserve's data-dependent posture remains in force at elevated rates as Q4 economic data accelerates. The 10-year Treasury yield held at 4.85% — near recent multi-year highs — while the 2-year eased marginally to 4.61%, leaving a +24bp positive curve slope that reflects a gradually normalising term structure after an extended period of inversion. With a dense December event calendar ahead — including the Fed's mid-month meeting and final monthly data releases — the near-term macro path hinges on whether inflation data provides cover for a cut or forces the committee to hold again into early 2027.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 3: EQUITIES -->
+  <span class="section-label">Section 3</span>
+  <div class="section-title">Equities</div>
+  <div class="section-body">
+    <p>SPY closed at <strong>$728.32 (+1.62%)</strong>, QQQ at <strong>$650.99 (+2.69%)</strong>, and IWM at <strong>$273.79 (+1.83%)</strong> in Friday's abbreviated session. Technology led meaningfully, with QQQ outperforming by more than 100bp — driven by semiconductor names. NVDA added a modest +0.80% on massive volume (185M shares), suggesting institutional participation without capitulation-level chasing.</p>
+    <ul>
+      <li><strong>SNDK (SanDisk / WD) +15.96%</strong> to $85.36 — data storage and AI-adjacent chip demand narrative; one of the most active large-cap names of the session.</li>
+      <li><strong>ZYN -75.94%</strong> to $2.43 — sharp single-session decline on elevated volume (4.9M shares); company-specific catalyst absent from available data.</li>
+    </ul>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4: FIXED INCOME (renumbered from 5) -->
+  <span class="section-label">Section 4</span>
+  <div class="section-title">Fixed Income</div>
+  <div class="section-body">
+    <p>The US 10-year yield stood at <strong>4.85%</strong> (as of 25 November), easing 6bp from the prior session's 4.91%, while the 2-year yield ticked down 2bp to <strong>4.61%</strong>. The resulting curve spread of <strong>+24bp</strong> (2s10s) marks a continued normalisation from the deeply inverted levels seen through 2024–2025. The curve is gently steepening: a steeper curve typically reflects improving growth expectations or reduced demand for duration at the long end. Front-end yields remain anchored by Fed guidance, while long-end pressure is a function of elevated term premium and ongoing fiscal supply.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 5: CURRENCIES (renumbered from 6) -->
+  <span class="section-label">Section 5</span>
+  <div class="section-title">Currencies</div>
+  <div class="section-body">
+    <p><strong>EUR/USD: 1.0918</strong> — the euro is holding steadily in the 1.09 range, supported by relative ECB caution on cuts but capped by softer European growth data relative to the US. <strong>USD/JPY: 159.74</strong> — the yen continues to soften against the dollar, approaching the psychologically significant 160 level where the Bank of Japan and Ministry of Finance have historically signalled discomfort with pace-of-depreciation. Any intervention commentary from Tokyo bears watching given the proximity to this threshold.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 6: COMMODITIES (renumbered from 7) -->
+  <span class="section-label">Section 6</span>
+  <div class="section-title">Commodities</div>
+  <div class="section-body">
+    <p><strong>Gold: $3,658.65/oz</strong> — spot gold is trading near all-time highs, underpinned by sustained central bank accumulation (particularly EM central banks), de-dollarisation hedging, and persistent geopolitical uncertainty. The simultaneous equity rally and gold strength is a hallmark of late-cycle positioning where investors hold both risk and safe-haven assets. <strong>WTI Crude: $82.24/bbl</strong> — oil has stabilised after pulling back from the high-$80s seen in mid-November, with OPEC+ supply discipline and Middle East geopolitical risk providing a support floor. Near-term direction likely hinges on December demand data from China and the December 4 OPEC+ meeting outcome.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 7: EARNINGS CALENDAR (renumbered from 9) -->
+  <span class="section-label">Section 7</span>
+  <div class="section-title">Earnings Radar</div>
+  <div class="section-body">
+    <p>A packed technology and software earnings slate unfolds over the next five trading days (30 Nov – 4 Dec). Key reports to watch:</p>
+    <table class="earnings-table">
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Date</th>
+          <th>Expected Move</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Marvell Technology (MRVL)</td>
+          <td>Dec 1 · Post-mkt</td>
+          <td>Est. $0.79 EPS — semiconductor AI infrastructure; market will scrutinise data centre revenue guidance.</td>
+        </tr>
+        <tr>
+          <td>MongoDB (MDB)</td>
+          <td>Dec 1 · Post-mkt</td>
+          <td>Est. $0.08 EPS — cloud database leader; Atlas growth rate and enterprise deal velocity in focus.</td>
+        </tr>
+        <tr>
+          <td>Okta (OKTA)</td>
+          <td>Dec 1 · Post-mkt</td>
+          <td>Est. $0.43 EPS — identity security platform; RPO growth and enterprise seat expansion watched closely.</td>
+        </tr>
+        <tr>
+          <td>Salesforce (CRM)</td>
+          <td>Dec 2 · Post-mkt</td>
+          <td>Est. $2.41 EPS — CRM bellwether; Agentforce AI platform adoption metrics will drive post-earnings direction.</td>
+        </tr>
+        <tr>
+          <td>Snowflake (SNOW)</td>
+          <td>Dec 2 · Post-mkt</td>
+          <td>Est. -$0.32 EPS — data cloud platform; product revenue growth and consumption trend are key catalysts.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /.container -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="container">
+    <span class="foot-brand">Market Quick Take · Monday, 30 November 2026</span>
+    <span class="foot-disc">For informational purposes only. Not investment advice.</span>
+  </div>
+</div>
+
+</body>
+</html>
