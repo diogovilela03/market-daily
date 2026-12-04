@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1a2332;
+  }
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid #003366;
+    padding: 32px 0 20px;
+  }
+  .masthead h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #003366;
+    letter-spacing: -0.5px;
+    line-height: 1;
+  }
+  .masthead .date {
+    font-size: 13px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 8px;
+  }
+  .masthead-divider {
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+    margin-top: 20px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: #f1f5f9;
+    padding: 12px 0;
+    width: 100%;
+  }
+  .snapshot-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    align-items: center;
+  }
+  .chip {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #1a2332;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+    padding: 0 10px;
+  }
+  .chip + .chip {
+    border-left: 1px solid #cbd5e1;
+  }
+  .chip .label { color: #6b7280; }
+  .chip .value { color: #1a2332; }
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+  .neutral { color: #6b7280; }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: #374151;
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid #003366;
+    padding-left: 16px;
+    line-height: 1.7;
+  }
+
+  /* SECTIONS */
+  .section {
+    margin-bottom: 0;
+  }
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #003366;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 10px;
+  }
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: #374151;
+    line-height: 1.8;
+  }
+  .section-body ul {
+    padding-left: 20px;
+  }
+  .section-body li {
+    margin-bottom: 6px;
+  }
+  .section-divider {
+    border: none;
+    border-bottom: 1px solid #e5e7eb;
+    margin: 28px 0;
+  }
+
+  /* WATCH PILL */
+  .watch-pill {
+    display: inline-block;
+    background: #fef3c7;
+    color: #b45309;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* EARNINGS TABLE */
+  .earnings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-weight: 400;
+    color: #374151;
+    margin-top: 12px;
+  }
+  .earnings-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #1a2332;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 8px 10px;
+    background: #f9fafb;
+  }
+  .earnings-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .earnings-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  /* FOOTER */
+  .footer {
+    background: #f1f5f9;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer span {
+    font-size: 12px;
+    font-weight: 400;
+  }
+  .footer .brand { color: #6b7280; }
+  .footer .disclaimer { color: #9ca3af; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <h1>MARKET QUICK TAKE</h1>
+    <div class="date">Friday, 4 December 2026</div>
+    <hr class="masthead-divider">
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <span class="chip">
+      <span class="label">SPY</span>
+      &nbsp;·&nbsp;
+      <span class="value">$739.18</span>
+      &nbsp;·&nbsp;
+      <span class="pos">+0.04%</span>
+    </span>
+    <span class="chip">
+      <span class="label">QQQ</span>
+      &nbsp;·&nbsp;
+      <span class="value">$672.16</span>
+      &nbsp;·&nbsp;
+      <span class="pos">+0.89%</span>
+    </span>
+    <span class="chip">
+      <span class="label">IWM</span>
+      &nbsp;·&nbsp;
+      <span class="value">$276.71</span>
+      &nbsp;·&nbsp;
+      <span class="neg">-0.09%</span>
+    </span>
+    <span class="chip">
+      <span class="label">VIX</span>
+      &nbsp;·&nbsp;
+      <span class="neutral">N/A</span>
+    </span>
+    <span class="chip">
+      <span class="label">US10Y</span>
+      &nbsp;·&nbsp;
+      <span class="value">5.07%</span>
+      &nbsp;·&nbsp;
+      <span class="pos">+1bp</span>
+    </span>
+    <span class="chip">
+      <span class="label">US2Y</span>
+      &nbsp;·&nbsp;
+      <span class="value">4.86%</span>
+      &nbsp;·&nbsp;
+      <span class="pos">+2bp</span>
+    </span>
+    <span class="chip">
+      <span class="label">EUR/USD</span>
+      &nbsp;·&nbsp;
+      <span class="value">1.0813</span>
+    </span>
+    <span class="chip">
+      <span class="label">GOLD</span>
+      &nbsp;·&nbsp;
+      <span class="value">$3,640.63</span>
+    </span>
+    <span class="chip">
+      <span class="label">WTI</span>
+      &nbsp;·&nbsp;
+      <span class="value">$86.72</span>
+      &nbsp;·&nbsp;
+      <span class="pos">+4.77%</span>
+    </span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <!-- EDITOR'S BRIEF -->
+  <p class="editors-brief">
+    Technology and semiconductors powered a split session on Thursday, with Nasdaq outpacing the broader tape as AI-adjacent names surged, while crypto-linked equities absorbed a sharp selloff and Treasury yields ticked higher into five-year-plus territory. Small caps lagged, underscoring the market's continued preference for large-cap growth amid a persistently elevated rate environment.
+  </p>
+
+  <!-- SECTION 1: MARKET DRIVERS -->
+  <div class="section">
+    <div class="section-label">Section 1</div>
+    <div class="section-title">Market Drivers</div>
+    <div class="section-body">
+      <ul>
+        <li><strong>Tech divergence:</strong> QQQ gained +0.89% while SPY inched up only +0.04% and IWM slipped -0.09%, highlighting strong rotational demand into large-cap technology and growth names.</li>
+        <li><strong>Semiconductor momentum:</strong> SOXL (3× Semi ETF) surged +13.3% and SanDisk (SNDK) jumped +12.3%, suggesting renewed conviction in chip demand driven by AI infrastructure buildout and potential M&A catalysts.</li>
+        <li><strong>Crypto unwind:</strong> Bitcoin proxy names collapsed — IBIT (BlackRock Bitcoin ETF) fell -12.0% and MicroStrategy (MSTR) dropped -15.5% — signalling broad deleveraging in digital-asset-exposed equities.</li>
+        <li><strong>Quantum computing enthusiasm:</strong> IonQ (IONQ) surged +20.3%, extending a year-long rally as institutional interest in quantum hardware names continues to accelerate ahead of key hardware milestones.</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2: MACRO -->
+  <div class="section">
+    <div class="section-label">Section 2</div>
+    <div class="section-title">Macro</div>
+    <div class="section-body">
+      <p>The 10-year Treasury yield held at 5.07% — its highest sustained level since the pre-GFC era — reinforcing the "higher for longer" rate narrative that has defined 2026. The 2-year at 4.86% leaves a +21bps positive spread, confirming the curve has exited inversion but remains historically flat, a posture consistent with markets pricing in a Fed on hold through H1 2027. Dollar strength persists: EUR/USD at 1.0813 reflects slowing eurozone growth relative to a resilient US economy, while USD/JPY holding at 160.87 keeps intervention risk elevated in Tokyo. Geopolitical risk premia remain embedded in energy and precious metals.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 3: EQUITIES -->
+  <div class="section">
+    <div class="section-label">Section 3</div>
+    <div class="section-title">Equities</div>
+    <div class="section-body">
+      <p>Major US indices closed mixed on December 3rd. <strong>SPY</strong> edged up +0.04% to $739.18 as the broader market digested elevated rate pressure. <strong>QQQ</strong> outperformed with a +0.89% gain to $672.16, powered by semiconductor and AI-adjacent names. <strong>IWM</strong> dipped -0.09% to $276.71, reflecting ongoing headwinds for small-cap borrowers in a 5%+ rate environment.</p>
+      <p style="margin-top:12px;"><strong>Notable movers:</strong> <strong>SNDK</strong> (SanDisk, $101.17) surged +12.3% on heavy volume of 143M shares, potentially catalysed by acquisition speculation or earnings pre-announcement. <strong>MSTR</strong> (MicroStrategy, $70.93) plunged -15.5% on 93M shares, dragged by the broader crypto selloff alongside the -12.0% decline in <strong>IBIT</strong> (BlackRock Bitcoin ETF).</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4: FIXED INCOME -->
+  <div class="section">
+    <div class="section-label">Section 4</div>
+    <div class="section-title">Fixed Income</div>
+    <div class="section-body">
+      <p>US Treasury yields remain elevated across the curve. The <strong>10-year yield stands at 5.07%</strong> (+1bp day-over-day), while the <strong>2-year yield sits at 4.86%</strong> (+2bps), producing a positive 2s10s spread of <strong>+21 basis points</strong>. The curve has steepened modestly since late November — 2Y was at 4.69% on November 27 — suggesting the market is beginning to price a longer duration of Fed restraint rather than near-term cuts. The term premium appears to be rebuilding, with fiscal concerns and persistent core inflation keeping long-end sellers active. Rate-sensitive sectors including utilities and REITs continue to face headwinds.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 5: CURRENCIES -->
+  <div class="section">
+    <div class="section-label">Section 5</div>
+    <div class="section-title">Currencies</div>
+    <div class="section-body">
+      <p><strong>EUR/USD at 1.0813</strong> keeps the euro near multi-year lows against the dollar, a reflection of diverging monetary policy cycles: the ECB has pivoted toward accommodation while the Fed holds. Any further deterioration in eurozone PMI data or German fiscal concerns could push the pair toward parity. <strong>USD/JPY at 160.87</strong> remains at psychologically sensitive levels. The yen's persistent weakness — driven by the Bank of Japan's reluctance to fully normalise policy — has drawn repeated verbal intervention from Japanese officials. A surprise BoJ rate hike or coordinated intervention remains a tail risk that FX traders are actively pricing.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 6: COMMODITIES -->
+  <div class="section">
+    <div class="section-label">Section 6</div>
+    <div class="section-title">Commodities</div>
+    <div class="section-body">
+      <p><strong>Gold at $3,640.63/oz</strong> continues to defy the conventional inverse relationship with real yields, trading at levels that reflect persistent central bank buying (particularly from EM central banks), geopolitical hedging demand, and structurally higher inflation expectations. The precious metal has held its footing even as the 10-year yield exceeds 5%, suggesting strong physical demand underpins prices. <strong>WTI crude at $86.72/bbl</strong> (up +4.77% week-over-week from $82.77) has regained ground, driven by tighter OPEC+ supply discipline and improving demand signals from Asia. The recovery in crude adds an inflationary tailwind that may further complicate the Fed's path.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 7: EARNINGS CALENDAR -->
+  <div class="section">
+    <div class="section-label">Section 7</div>
+    <div class="section-title">Earnings Radar</div>
+    <div class="section-body">
+      <p>Key reports due in the next five trading days. Broadcom and Costco are the marquee releases, with Broadcom serving as a critical read on AI semiconductor demand and Costco offering a bellwether for resilient consumer spending.</p>
+      <table class="earnings-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Date</th>
+            <th>EPS Estimate</th>
+            <th>Context</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>TOL</strong> — Toll Brothers</td>
+            <td>Dec 7 (PM)</td>
+            <td>$4.88</td>
+            <td>Homebuilder health in high-rate environment</td>
+          </tr>
+          <tr>
+            <td><strong>ASO</strong> — Academy Sports</td>
+            <td>Dec 8 (AM)</td>
+            <td>$1.21</td>
+            <td>Discretionary consumer spending indicator</td>
+          </tr>
+          <tr>
+            <td><strong>LULU</strong> — Lululemon</td>
+            <td>Dec 8 (PM)</td>
+            <td>$0.98</td>
+            <td>Premium consumer resilience check</td>
+          </tr>
+          <tr>
+            <td><strong>AVGO</strong> — Broadcom</td>
+            <td>Dec 9 (PM)</td>
+            <td>$3.45</td>
+            <td>AI chip demand, custom ASIC growth outlook</td>
+          </tr>
+          <tr>
+            <td><strong>COST</strong> — Costco</td>
+            <td>Dec 10 (PM)</td>
+            <td>$4.89</td>
+            <td>Consumer staples bellwether, membership trends</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div><!-- /.container -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="container">
+    <span class="brand">Market Quick Take &middot; Friday, 4 December 2026</span>
+    <span class="disclaimer">For informational purposes only. Not investment advice.</span>
+  </div>
+</div>
+
+</body>
+</html>
