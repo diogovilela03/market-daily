@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: #ffffff; color: #1a2332; }
+
+  .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* MASTHEAD */
+  .masthead { border-top: 3px solid #003366; padding: 32px 0 20px; border-bottom: 1px solid #e5e7eb; }
+  .masthead__title { font-size: 42px; font-weight: 700; color: #003366; letter-spacing: -0.5px; }
+  .masthead__date { font-size: 13px; font-weight: 400; color: #6b7280; margin-top: 6px; }
+
+  /* SNAPSHOT BAR */
+  .snapshot { background: #f1f5f9; padding: 12px 0; }
+  .snapshot__inner { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 0; }
+  .chip { font-size: 12px; font-weight: 500; color: #1a2332; text-transform: uppercase; letter-spacing: 0.03em; white-space: nowrap; padding: 2px 10px; }
+  .chip:not(:last-child)::after { content: '|'; margin-left: 10px; color: #9ca3af; }
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+  .na { color: #6b7280; }
+
+  /* EDITOR'S BRIEF */
+  .brief { font-size: 18px; font-weight: 400; font-style: italic; color: #374151; max-width: 760px; margin: 28px 0; border-left: 3px solid #003366; padding-left: 16px; line-height: 1.7; }
+
+  /* SECTIONS */
+  .sections { max-width: 860px; }
+  .watch-pill { display: inline-block; color: #b45309; background: #fef3c7; border-radius: 4px; font-size: 11px; font-weight: 500; padding: 2px 8px; margin-bottom: 8px; }
+  .section-label { font-size: 11px; font-weight: 500; color: #003366; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 6px; }
+  .section-title { font-size: 24px; font-weight: 700; color: #1a2332; margin-bottom: 10px; }
+  .section-body { font-size: 15px; font-weight: 400; line-height: 1.8; color: #374151; }
+  .section-body ul { padding-left: 20px; }
+  .section-body ul li { margin-bottom: 6px; }
+  .section-body p + p { margin-top: 12px; }
+  .section-divider { border: none; border-top: 1px solid #e5e7eb; margin: 28px 0; }
+
+  /* EARNINGS TABLE */
+  .earnings-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 12px; }
+  .earnings-table th, .earnings-table td { border: 1px solid #e5e7eb; padding: 8px 12px; text-align: left; }
+  .earnings-table th { font-weight: 600; background: #f9fafb; color: #1a2332; }
+  .earnings-table td { color: #374151; }
+
+  /* FOOTER */
+  .footer { background: #f1f5f9; border-top: 1px solid #e5e7eb; margin-top: 48px; padding: 20px 0; }
+  .footer__inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="masthead">
+    <div class="masthead__title">MARKET QUICK TAKE</div>
+    <div class="masthead__date">Tuesday, 8 December 2026</div>
+  </div>
+</div>
+
+<div class="snapshot">
+  <div class="container">
+    <div class="snapshot__inner">
+      <span class="chip">SPY · 721.14 · <span class="neg">-0.95%</span></span>
+      <span class="chip">QQQ · 644.16 · <span class="neg">-1.57%</span></span>
+      <span class="chip">IWM · 271.44 · <span class="neg">-1.58%</span></span>
+      <span class="chip">VIX · <span class="na">N/A</span></span>
+      <span class="chip">US10Y · 5.01% · <span class="neg">-7bps</span></span>
+      <span class="chip">US2Y · 4.79% · <span class="neg">-7bps</span></span>
+      <span class="chip">EUR/USD · 1.0878</span>
+      <span class="chip">GOLD · 3,785.47</span>
+      <span class="chip">WTI · 86.72</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <p class="brief">Equities sold off broadly on Monday as markets positioned cautiously ahead of the Federal Reserve's December policy meeting — the FOMC convenes today and is widely expected to deliver a quarter-point rate hike on Wednesday, its first move since September. Technology and semiconductor names led the declines, with QQQ shedding 1.57% and small-cap IWM losing 1.58%, while Treasuries rallied modestly on safe-haven demand, gold held near record territory above $3,785, and crude firmed above $86 on lingering Middle East supply risk.</p>
+
+  <div class="sections">
+
+    <!-- Section 1: Market Drivers -->
+    <div class="section-label">Section 01</div>
+    <div class="section-title">Market Drivers</div>
+    <div class="section-body">
+      <ul>
+        <li>Pre-FOMC positioning dominated Monday's session, with CME FedWatch pricing a 94.6% probability of a 25bp hike at Wednesday's decision, suppressing risk appetite and triggering broad equity de-risking.</li>
+        <li>Technology and semiconductor stocks bore the brunt of the selloff as Nvidia continued its multi-session slide and Tesla fell approximately 10%, extending a rotation out of AI-infrastructure names that had carried the Nasdaq to record highs.</li>
+        <li>Small-cap underperformance (IWM -1.58%) reflects heightened sensitivity to borrowing costs — rate-sensitive smaller companies face disproportionate pressure from tighter financial conditions relative to large-cap peers.</li>
+        <li>Thursday's CPI release looms as the next key catalyst; a hotter-than-expected print would reinforce expectations for additional Fed tightening in 2027 and could extend the equity selloff into year-end.</li>
+      </ul>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 2: Macro -->
+    <span class="watch-pill">⚡ WATCH</span>
+    <div class="section-label">Section 02</div>
+    <div class="section-title">Macro</div>
+    <div class="section-body">
+      <p>The Federal Open Market Committee begins its final two-day meeting of 2026 today, with Chair Kevin Warsh set to announce the decision at 2 PM ET on Wednesday, December 9. Markets have near-fully priced a 25-basis-point rate hike — which would bring the target range to 4.00%–4.25% and mark the resumption of the tightening cycle that paused after December 2025 cuts. The larger market focus is on the December dot-plot: how many additional hikes policymakers signal for 2027 will shape both the yield curve and risk asset pricing into year-end. CPI data follows on Thursday, creating a compressed two-day risk window for investors. Any divergence between the Fed's projected path and current market expectations — currently pricing modest tightening in 2027 — could generate outsized moves in rates and equities.</p>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 3: Equities -->
+    <div class="section-label">Section 03</div>
+    <div class="section-title">Equities</div>
+    <div class="section-body">
+      <p>All three major index proxies declined in Monday's session. SPY fell $6.94 to $721.14 (-0.95%), with the S&amp;P 500 posting its lowest close since before Thanksgiving. QQQ shed $10.25 to $644.16 (-1.57%) as Nasdaq-100 components faced broad selling. IWM was the relative laggard, dropping $4.36 to $271.44 (-1.58%), reflecting heightened rate sensitivity in small-cap names. Volume was elevated across all three, suggesting institutional repositioning rather than thin-market noise.</p>
+      <p><strong>Notable movers:</strong> Nvidia (NVDA) extended its multi-session decline as chip-sector rotation deepened amid concerns that near-term AI infrastructure spending may be moderating — the stock has now shed significant ground from its recent highs. Tesla (TSLA) suffered one of its steepest single-session drops in recent weeks, falling approximately 10%, dragged by both macro headwinds and concentrated selling in high-valuation growth names ahead of the Fed.</p>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 4: Fixed Income -->
+    <div class="section-label">Section 04</div>
+    <div class="section-title">Fixed Income</div>
+    <div class="section-body">
+      <p>The 10-year Treasury yield eased to 5.01% from 5.08% at the prior session, while the 2-year yield declined to 4.79% from 4.86%, as safe-haven demand provided modest support across the curve in Monday's risk-off environment. The 10Y–2Y spread sits at +22 basis points, sustaining a modestly steepening curve and keeping it well clear of the inversion levels that characterized much of 2024–2025. With a 25bp Fed hike fully priced for Wednesday, the market's attention has shifted to the terminal rate — specifically, how aggressively the dot-plot signals additional tightening in 2027. A hawkish dot-plot could push the 2-year yield sharply higher given its near-term policy sensitivity, potentially compressing the spread.</p>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 5: Currencies -->
+    <div class="section-label">Section 05</div>
+    <div class="section-title">Currencies</div>
+    <div class="section-body">
+      <p>EUR/USD traded at 1.0878, with the euro holding relatively stable despite dollar strength as European data resilience and ECB policy expectations provided partial offset. USD/JPY advanced to 160.40, sustaining its relentless pressure on the yen as the Bank of Japan maintains its ultra-accommodative stance in direct contrast to the Fed's renewed tightening path. At these levels, the yen sits near multi-decade lows against the dollar, keeping verbal intervention risk elevated from Tokyo. Any hawkish surprise in the Fed's Wednesday dot-plot — signalling multiple 2027 hikes — could send USD/JPY toward the 162 handle and amplify verbal intervention signals from Japanese officials.</p>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 6: Commodities -->
+    <div class="section-label">Section 06</div>
+    <div class="section-title">Commodities</div>
+    <div class="section-body">
+      <p>Gold spot held at $3,785.47, sustaining its position near record territory as geopolitical risk premiums and persistent central-bank accumulation continue to underpin the metal — even against the headwind of a rising rate environment. The yellow metal has demonstrated unusual resilience to dollar strength, suggesting structural demand rather than purely tactical positioning. WTI crude firmed to $86.72 (most recent daily close), supported by ongoing Middle East supply risk and tightening US inventories. Oil remains within the analyst consensus range of $75–$105 established after the sharp 2026 spike that briefly pushed prices above $119. OPEC+ supply discipline into year-end remains a key support factor for prices above the $80 floor.</p>
+    </div>
+    <hr class="section-divider">
+
+    <!-- Section 7: Earnings Radar -->
+    <div class="section-label">Section 07</div>
+    <div class="section-title">Earnings Radar</div>
+    <div class="section-body">
+      <p>Key reports due over the next five trading days (December 8–12):</p>
+      <table class="earnings-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Date</th>
+            <th>Expected Move</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Broadcom (AVGO)</td>
+            <td>Dec 9, post-market</td>
+            <td>EPS est. $3.45 · AI networking revenue guidance in focus</td>
+          </tr>
+          <tr>
+            <td>Adobe (ADBE)</td>
+            <td>Dec 9, post-market</td>
+            <td>EPS est. $5.11 · AI-integrated Creative Cloud adoption key</td>
+          </tr>
+          <tr>
+            <td>Costco (COST)</td>
+            <td>Dec 10, post-market</td>
+            <td>EPS est. $4.88 · Membership renewal and holiday traffic</td>
+          </tr>
+          <tr>
+            <td>Lululemon (LULU)</td>
+            <td>Dec 8, post-market</td>
+            <td>EPS est. $0.98 · Holiday demand and inventory levels</td>
+          </tr>
+          <tr>
+            <td>AutoZone (AZO)</td>
+            <td>Dec 8, pre-market</td>
+            <td>EPS est. $36.06 · Same-store sales and DIY vs. DIFM mix</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;">Broadcom and Adobe report Wednesday evening — the same day as the Fed rate decision — creating compounded event risk for tech positioning. AVGO's AI networking revenue guidance will be scrutinised in light of the week's broader chip-sector selloff.</p>
+    </div>
+
+  </div><!-- .sections -->
+</div><!-- .container -->
+
+<div class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <span style="font-size:12px;font-weight:400;color:#6b7280;">Market Quick Take · Tuesday, 8 December 2026</span>
+      <span style="font-size:12px;font-weight:400;color:#9ca3af;">For informational purposes only. Not investment advice.</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
