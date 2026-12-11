@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take — 11 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1a2332;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid #003366;
+    padding: 32px 0 20px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .masthead-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #003366;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  .masthead-date {
+    font-size: 13px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 6px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: #f1f5f9;
+    padding: 12px 0;
+    width: 100%;
+  }
+  .snapshot-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    align-items: center;
+  }
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1a2332;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding: 0 10px;
+  }
+  .chip:first-child { padding-left: 0; }
+  .chip-sep {
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 400;
+  }
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    color: #374151;
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid #003366;
+    padding-left: 16px;
+    line-height: 1.7;
+  }
+
+  /* SECTIONS */
+  .sections {
+    max-width: 860px;
+  }
+  .section { margin-bottom: 0; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #003366;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 10px;
+  }
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #374151;
+  }
+  .section-body ul {
+    padding-left: 8px;
+    list-style: disc;
+    margin-left: 16px;
+  }
+  .section-body ul li {
+    margin-bottom: 6px;
+  }
+
+  .watch-pill {
+    display: inline-block;
+    background: #fef3c7;
+    color: #b45309;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 28px 0;
+  }
+
+  /* EARNINGS TABLE */
+  .earnings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 12px;
+  }
+  .earnings-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #1a2332;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    background: #f1f5f9;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .earnings-table td {
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+    vertical-align: top;
+  }
+  .earnings-table tr:hover td {
+    background: #f9fafb;
+  }
+
+  /* FOOTER */
+  .page-footer {
+    background: #f1f5f9;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer-brand {
+    font-size: 12px;
+    font-weight: 400;
+    color: #6b7280;
+  }
+  .footer-disclaimer {
+    font-size: 12px;
+    font-weight: 400;
+    color: #9ca3af;
+  }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <div class="masthead-title">MARKET QUICK TAKE</div>
+    <div class="masthead-date">Thursday, 11 December 2026</div>
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <span class="chip">SPY · $703.50 · <span class="neg">-2.93%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">QQQ · $632.60 · <span class="neg">-3.23%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">IWM · $264.13 · <span class="neg">-3.05%</span></span>
+    <span class="chip-sep">|</span>
+    <span class="chip">VIX · N/A</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">US10Y · 4.92%</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">US2Y · 4.78%</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">EUR/USD · 1.0790</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">GOLD · $3,671.65</span>
+    <span class="chip-sep">|</span>
+    <span class="chip">WTI · $84.21</span>
+  </div>
+</div>
+
+<!-- EDITOR'S BRIEF -->
+<div class="container">
+  <div class="editors-brief">
+    US equities endured a sharp, broad-based selloff on Wednesday, with the S&amp;P 500 shedding nearly 3% and tech-heavy QQQ leading losses at -3.23%, as elevated long-end yields near 5% continued to weigh on valuations. Small caps were not spared — IWM dropped 3.05% — suggesting the pressure is systemic rather than sector-specific, with high-volume leveraged ETF activity pointing to forced deleveraging across the tape.
+  </div>
+
+  <!-- SECTIONS -->
+  <div class="sections">
+
+    <!-- SECTION 1: Market Drivers -->
+    <div class="section">
+      <div class="section-label">Section 1</div>
+      <div class="section-title">Market Drivers</div>
+      <div class="section-body">
+        <ul>
+          <li><strong>Broad risk-off across asset classes:</strong> All three major US equity indices fell approximately 3% in unison, a pattern consistent with macro-driven de-risking rather than idiosyncratic sector rotation.</li>
+          <li><strong>Semiconductor stress amplified by leveraged ETFs:</strong> SOXL (3× leveraged semiconductors) and SOXS (inverse semiconductors) topped volume charts alongside NVDA, indicating concentrated positioning unwind in the semiconductor complex.</li>
+          <li><strong>Elevated rate environment sustaining valuation compression:</strong> The 10-year Treasury at 4.92% continues to act as a headwind for growth equity multiples, reinforcing the rotation away from duration-sensitive assets.</li>
+          <li><strong>Institutional hedging activity visible:</strong> SQQQ and TQQQ both featured among most-actively-traded names, reflecting elevated two-sided conviction — investors either protecting downside or speculating on a snap-back.</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 2: Macro -->
+    <div class="section">
+      <div class="section-label">Section 2</div>
+      <div class="section-title">Macro</div>
+      <div class="section-body">
+        <p>The rate environment remains the dominant macro variable: the US 10-year yield held near 4.92% — just off its recent peak of 5.08% — keeping financial conditions tight and amplifying discount-rate pressure across equity markets. The 2-year yield at 4.78% leaves the curve in modest positive territory (+14bps), suggesting the market is no longer pricing imminent recession but has not abandoned its skepticism toward near-term Fed easing. The dollar's continued strength versus the yen (USD/JPY 161.36) underscores the divergence between Fed restraint and the Bank of Japan's still-accommodative posture, adding currency friction for multinational earners.</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 3: Equities -->
+    <div class="section">
+      <div class="section-label">Section 3</div>
+      <div class="section-title">Equities</div>
+      <div class="section-body">
+        <p>The S&amp;P 500 proxy (SPY) closed at $703.50, down $21.25 (-2.93%) from $724.75. The Nasdaq-100 proxy (QQQ) fell to $632.60, off $21.09 (-3.23%), with tech leading the decline on rate sensitivity. Small-cap IWM dropped to $264.13, losing $8.31 (-3.05%) — signaling that the selloff carried risk aversion across market-cap tiers, not merely a large-cap repricing event. Volume in IBIT (BlackRock's spot Bitcoin ETF) also cracked the top 20 most-active list, suggesting risk-off sentiment extended into crypto-adjacent equity instruments.</p>
+        <p style="margin-top:10px;"><strong>Notable movers by volume:</strong> SOXL (semiconductor bull ETF) and NVDA topped activity charts, suggesting the semiconductor complex bore disproportionate selling pressure. SOXS (inverse semiconductor ETF) appearing alongside confirms two-sided volatility in the space.</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 4: Fixed Income (was 5) -->
+    <div class="section">
+      <div class="section-label">Section 4</div>
+      <div class="section-title">Fixed Income</div>
+      <div class="section-body">
+        <p>The 10-year Treasury yield stood at 4.92% as of December 9, while the 2-year yield was at 4.78%, producing a spread of +14 basis points — a modestly positive curve. This marks a meaningful shift from the deeply inverted conditions that persisted through much of 2024–2025; the curve's return to positive slope removes one of the more persistent recession signals but does not indicate aggressive easing expectations. With both short and long-end yields holding above 4.75%, real borrowing costs remain restrictive, maintaining downward pressure on rate-sensitive sectors including housing, consumer credit, and long-duration tech.</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 5: Currencies (was 6) -->
+    <div class="section">
+      <div class="section-label">Section 5</div>
+      <div class="section-title">Currencies</div>
+      <div class="section-body">
+        <p>EUR/USD held at 1.0790, keeping the euro near recent lows as US rate differentials favor the dollar. The lack of decisive ECB easing alongside sticky inflation in the eurozone has limited the euro's downside, but structural headwinds — including softer European growth and ongoing energy cost pressures — keep the pair range-bound below 1.10. USD/JPY at 161.36 remains a focal point: the yen is near multi-decade lows against the dollar, sustained by the Bank of Japan's reluctance to tighten aggressively even as domestic inflation has firmed. Any unexpected BoJ communication shift could trigger outsized yen appreciation and unwind carry trades that have been a source of global liquidity.</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 6: Commodities (was 7) -->
+    <div class="section">
+      <div class="section-label">Section 6</div>
+      <div class="section-title">Commodities</div>
+      <div class="section-body">
+        <p>Gold spot reached $3,671.65/oz — a level that reflects both persistent central bank accumulation and investor demand for hard-asset insurance against currency debasement. Gold's elevation despite a strong dollar signals that the traditional inverse relationship is being overridden by structural demand from emerging market central banks and geopolitical hedging flows. WTI crude was last at $84.21/bbl (December 8 close), a notable decline from the $107+ levels seen in late October, suggesting that OPEC+ supply adjustments and demand-side concerns are creating a more balanced oil market. At current levels, crude remains supportive of energy sector earnings without reaching the inflation-reigniting threshold seen at $100+.</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- SECTION 7: Earnings Calendar (was 9) -->
+    <div class="section">
+      <div class="section-label">Section 7</div>
+      <div class="section-title">Earnings Radar</div>
+      <div class="section-body">
+        <p>Key reports due over the next five trading days (December 11–17). Oracle's cloud update and Micron's semiconductor demand read will set the tone for the broader tech sector into year-end.</p>
+        <table class="earnings-table">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>EPS Estimate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Oracle (ORCL)</strong></td>
+              <td>Mon, Dec 14</td>
+              <td>Post-market</td>
+              <td>$1.56</td>
+            </tr>
+            <tr>
+              <td><strong>Jabil (JBL)</strong></td>
+              <td>Wed, Dec 16</td>
+              <td>Pre-market</td>
+              <td>$3.54</td>
+            </tr>
+            <tr>
+              <td><strong>Lennar (LEN)</strong></td>
+              <td>Wed, Dec 16</td>
+              <td>Post-market</td>
+              <td>$1.44</td>
+            </tr>
+            <tr>
+              <td><strong>Accenture (ACN)</strong></td>
+              <td>Thu, Dec 17</td>
+              <td>Pre-market</td>
+              <td>$3.90</td>
+            </tr>
+            <tr>
+              <td><strong>Micron Technology (MU)</strong></td>
+              <td>Thu, Dec 17</td>
+              <td>Post-market</td>
+              <td>$37.95</td>
+            </tr>
+            <tr>
+              <td><strong>Nike (NKE)</strong></td>
+              <td>Thu, Dec 17</td>
+              <td>Post-market</td>
+              <td>$0.36</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div><!-- /sections -->
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<div class="page-footer">
+  <div class="footer-inner">
+    <span class="footer-brand">Market Quick Take · Thursday, 11 December 2026</span>
+    <span class="footer-disclaimer">For informational purposes only. Not investment advice.</span>
+  </div>
+</div>
+
+</body>
+</html>
