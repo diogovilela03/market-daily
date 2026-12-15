@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take — Tuesday, 15 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1a2332;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid #003366;
+    padding: 32px 0 20px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .masthead-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #003366;
+    letter-spacing: -0.5px;
+    line-height: 1;
+  }
+
+  .masthead-date {
+    font-size: 13px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 8px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: #f1f5f9;
+    padding: 12px 0;
+    width: 100%;
+  }
+
+  .snapshot-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    align-items: center;
+  }
+
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1a2332;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    padding: 0 10px;
+  }
+
+  .chip + .chip::before {
+    content: '|';
+    margin-right: 10px;
+    color: #9ca3af;
+  }
+
+  .chip .chip-label { color: #6b7280; }
+  .chip .chip-sep { margin: 0 3px; color: #9ca3af; }
+  .chip .pos { color: #16a34a; }
+  .chip .neg { color: #dc2626; }
+  .chip .neutral { color: #1a2332; }
+  .chip .na { color: #9ca3af; }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    color: #374151;
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid #003366;
+    padding-left: 16px;
+    line-height: 1.7;
+  }
+
+  /* SECTIONS */
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #003366;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: #374151;
+    line-height: 1.8;
+  }
+
+  .section-body ul {
+    padding-left: 8px;
+    list-style: disc;
+    margin-left: 16px;
+  }
+
+  .section-body ul li {
+    margin-bottom: 6px;
+  }
+
+  .section-divider {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 28px 0;
+  }
+
+  .watch-pill {
+    display: inline-block;
+    background: #fef3c7;
+    color: #b45309;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+  }
+
+  /* EARNINGS TABLE */
+  .earnings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-weight: 400;
+    color: #374151;
+    margin-top: 12px;
+  }
+
+  .earnings-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #1a2332;
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .earnings-table td {
+    padding: 8px 12px;
+    border: 1px solid #e5e7eb;
+    vertical-align: top;
+  }
+
+  .earnings-table tr:hover td { background: #f9fafb; }
+
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+
+  /* FOOTER */
+  .footer {
+    background: #f1f5f9;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .footer-left {
+    font-size: 12px;
+    font-weight: 400;
+    color: #6b7280;
+  }
+
+  .footer-right {
+    font-size: 12px;
+    font-weight: 400;
+    color: #9ca3af;
+  }
+
+  @media (max-width: 600px) {
+    .masthead-title { font-size: 28px; }
+    .section-title { font-size: 20px; }
+    .editors-brief { font-size: 15px; }
+    .snapshot-inner { gap: 6px 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <div class="masthead-title">MARKET QUICK TAKE</div>
+    <div class="masthead-date">Tuesday, 15 December 2026</div>
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="container">
+    <div class="snapshot-inner">
+      <span class="chip">
+        <span class="chip-label">SPY</span><span class="chip-sep">·</span>$697.43<span class="chip-sep">·</span><span class="neg">-1.11%</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">QQQ</span><span class="chip-sep">·</span>$631.80<span class="chip-sep">·</span><span class="neg">-1.37%</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">IWM</span><span class="chip-sep">·</span>$260.92<span class="chip-sep">·</span><span class="neg">-0.89%</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">VIX</span><span class="chip-sep">·</span><span class="na">N/A</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">US10Y</span><span class="chip-sep">·</span>4.88%<span class="chip-sep">·</span><span class="na">N/A</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">US2Y</span><span class="chip-sep">·</span>4.74%<span class="chip-sep">·</span><span class="na">N/A</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">EUR/USD</span><span class="chip-sep">·</span>1.0734<span class="chip-sep">·</span><span class="na">N/A</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">GOLD</span><span class="chip-sep">·</span>$3,703<span class="chip-sep">·</span><span class="na">N/A</span>
+      </span>
+      <span class="chip">
+        <span class="chip-label">WTI</span><span class="chip-sep">·</span>$84.21<span class="chip-sep">·</span><span class="pos">+0.75%</span>
+      </span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- EDITOR'S BRIEF -->
+  <div class="editors-brief">
+    Monday's session closed broadly lower as elevated long-end Treasury yields and dollar strength weighed on risk assets across the board, with tech-heavy QQQ leading losses at -1.37%. Gold at $3,703/oz and a USD/JPY rate near 162 signal persistent safe-haven demand and yen fragility heading into a pivotal earnings week anchored by Micron, Nike, and Accenture.
+  </div>
+
+  <!-- SECTION 1: MARKET DRIVERS -->
+  <div class="section-label">Section 1</div>
+  <div class="section-title">Market Drivers</div>
+  <div class="section-body">
+    <ul>
+      <li><strong>Broad risk-off selloff:</strong> All three major ETFs ended Monday in the red — SPY -1.11%, QQQ -1.37%, IWM -0.89% — as persistent rate-related headwinds dampened sentiment across cap sizes and sectors.</li>
+      <li><strong>Rate-sensitive growth under pressure:</strong> QQQ underperformed its large-cap (SPY) and small-cap (IWM) peers, consistent with the ongoing valuation compression in long-duration tech names as the 10-year yield holds near 4.88%.</li>
+      <li><strong>Dollar dominance persists:</strong> USD/JPY at 161.93 reflects continued yen weakness driven by the divergence between the Fed's hold-higher-for-longer stance and the Bank of Japan's cautious policy normalization, amplifying carry trade dynamics.</li>
+      <li><strong>High-impact earnings imminent:</strong> Micron Technology (MU, Dec 17 post-market) is the week's marquee report — a bellwether for the AI memory cycle — with Nike and Accenture adding consumer and IT services color the same day.</li>
+    </ul>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2: MACRO -->
+  <div class="section-label">Section 2</div>
+  <div class="section-title">Macro</div>
+  <div class="section-body">
+    <p>The 10-year Treasury yield remained anchored at 4.88%, near its highest levels of the cycle, as the market continues to price out near-term Fed easing in the face of resilient economic data. The 2-year yield at 4.74% leaves the curve mildly positive at +14 basis points — a partial normalization from prior inversion — but the absolute level of rates remains restrictive for rate-sensitive sectors. With no major macro data releases (CPI, NFP, FOMC) in the immediate calendar window, the week's macro narrative will be shaped largely by corporate guidance from key earnings reports, particularly those from consumer-facing and capital-spending-sensitive companies.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 3: EQUITIES -->
+  <div class="section-label">Section 3</div>
+  <div class="section-title">Equities</div>
+  <div class="section-body">
+    <p>SPY closed at $697.43 on Monday, down $7.86 (-1.11%), retreating from Friday's $705.29. QQQ fell $8.77 (-1.37%) to $631.80 — the largest percentage decline among the three major ETFs — confirming Nasdaq's elevated sensitivity to yield dynamics at current levels. IWM shed $2.33 (-0.89%) to $260.92, with small caps showing relative resilience, though still unable to escape the broad selloff. Gainers and losers data was unavailable from this session's market data feed; volume was notably elevated across all three ETFs, suggesting institutional repositioning into year-end.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4: FIXED INCOME -->
+  <div class="section-label">Section 4</div>
+  <div class="section-title">Fixed Income</div>
+  <div class="section-body">
+    <p>The 10-year Treasury yield stands at 4.88%, while the 2-year holds at 4.74%, producing a 14-basis-point positive spread. The curve's mild steepening reflects a shift from the deeply inverted readings earlier in the cycle, as long-end yields have risen faster than short-end ones — a dynamic consistent with markets pricing in longer-run term premium and fiscal concerns rather than near-term cuts. At these levels, risk-free rates continue to compete meaningfully with equity earnings yields, keeping upward pressure on equity discount rates and suppressing price-to-earnings multiples particularly in growth segments.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 5: CURRENCIES -->
+  <div class="section-label">Section 5</div>
+  <div class="section-title">Currencies</div>
+  <div class="section-body">
+    <p>EUR/USD trades at 1.0734, holding in the lower half of its recent range as broad dollar strength limits euro upside. The ECB's cautious easing path and ongoing European growth headwinds keep the pair capped. USD/JPY at 161.93 sits close to the psychologically significant 162 handle — a level that has historically attracted Japanese Ministry of Finance verbal intervention signals. The yen's weakness reflects the persistent carry trade appeal of the USD/JPY divergence story, with the BoJ remaining among the last major central banks to hold ultra-accommodative policy. A surprise BoJ pivot or escalating intervention risk are the two catalysts most likely to drive sharp yen appreciation.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 6: COMMODITIES -->
+  <div class="section-label">Section 6</div>
+  <div class="section-title">Commodities</div>
+  <div class="section-body">
+    <p>Gold spot is at $3,703.16/oz — a historically elevated level reflecting sustained central bank accumulation, geopolitical hedging demand, and de-dollarization trends that have driven the metal well above prior cycle peaks. The rally persists despite positive real yields, underscoring structural demand independent of traditional rate dynamics. WTI crude's most recent data point was $84.21/bbl (as of December 8), with the market trading in a rangebound band as OPEC+ supply discipline balances against demand uncertainty tied to China's uneven recovery and global goods trade softness. The recent decline from October's $107+ highs points to meaningful demand-side moderation.</p>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 7: EARNINGS CALENDAR -->
+  <div class="section-label">Section 7</div>
+  <div class="section-title">Earnings Calendar</div>
+  <div class="section-body">
+    <p>Key reports due in the next five trading days (December 15–19, 2026):</p>
+    <table class="earnings-table">
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Date</th>
+          <th>Expected Move Context</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Micron Technology (MU)</strong></td>
+          <td>Dec 17 · Post-market</td>
+          <td>Est. $37.95/share. Semiconductor bellwether for AI memory demand cycle; options implying high-single-digit move.</td>
+        </tr>
+        <tr>
+          <td><strong>Nike (NKE)</strong></td>
+          <td>Dec 17 · Post-market</td>
+          <td>Est. $0.36/share. Consumer discretionary bellwether; focus on North America demand and China recovery trajectory.</td>
+        </tr>
+        <tr>
+          <td><strong>Accenture (ACN)</strong></td>
+          <td>Dec 17 · Pre-market</td>
+          <td>Est. $3.90/share. IT services demand indicator; AI consulting bookings will be closely watched by the sector.</td>
+        </tr>
+        <tr>
+          <td><strong>Lennar (LEN)</strong></td>
+          <td>Dec 16 · Post-market</td>
+          <td>Est. $1.44/share. Major homebuilder; order trends and cancellation rates will reflect mortgage rate impact.</td>
+        </tr>
+        <tr>
+          <td><strong>Darden Restaurants (DRI)</strong></td>
+          <td>Dec 18 · Pre-market</td>
+          <td>Est. $2.28/share. Casual dining proxy for consumer spending health; same-store sales growth in focus.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div><!-- /.container -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-left">Market Quick Take · Tuesday, 15 December 2026</span>
+      <span class="footer-right">For informational purposes only. Not investment advice.</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
