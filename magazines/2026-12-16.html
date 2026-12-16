@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take — Tuesday, 16 December 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #ffffff;
+    color: #1a2332;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid #003366;
+    padding: 32px 0 20px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .masthead h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #003366;
+    letter-spacing: -0.5px;
+    line-height: 1;
+  }
+  .masthead .date {
+    font-size: 13px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 6px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: #f1f5f9;
+    padding: 12px 0;
+    width: 100%;
+    overflow-x: auto;
+  }
+  .snapshot-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    align-items: center;
+    padding: 0 24px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    color: #1a2332;
+    text-transform: uppercase;
+    white-space: nowrap;
+    padding: 0 10px;
+    border-right: 1px solid #d1d5db;
+  }
+  .chip:last-child { border-right: none; }
+  .chip .sep { margin: 0 3px; color: #9ca3af; }
+  .pos { color: #16a34a; }
+  .neg { color: #dc2626; }
+  .na-val { color: #6b7280; }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    color: #374151;
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid #003366;
+    padding-left: 16px;
+    line-height: 1.7;
+  }
+
+  /* SECTIONS */
+  .section { margin-bottom: 0; }
+  .section-divider {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 28px 0;
+  }
+  .watch-pill {
+    display: inline-block;
+    background: #fef3c7;
+    color: #b45309;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+  }
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: #003366;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 10px;
+    line-height: 1.2;
+  }
+  .body-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #374151;
+  }
+  .body-text ul {
+    padding-left: 20px;
+    margin-top: 6px;
+  }
+  .body-text ul li {
+    margin-bottom: 6px;
+  }
+
+  /* EARNINGS TABLE */
+  .earnings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-top: 12px;
+  }
+  .earnings-table th {
+    text-align: left;
+    font-weight: 600;
+    color: #1a2332;
+    border: 1px solid #e5e7eb;
+    padding: 8px 12px;
+    background: #f9fafb;
+  }
+  .earnings-table td {
+    border: 1px solid #e5e7eb;
+    padding: 8px 12px;
+    color: #374151;
+  }
+  .earnings-table tr:nth-child(even) td { background: #f9fafb; }
+
+  /* FOOTER */
+  .footer {
+    background: #f1f5f9;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer span {
+    font-size: 12px;
+    font-weight: 400;
+  }
+  .footer .footer-title { color: #6b7280; }
+  .footer .footer-disclaimer { color: #9ca3af; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <h1>MARKET QUICK TAKE</h1>
+    <p class="date">Tuesday, 16 December 2026</p>
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <div class="chip">SPY<span class="sep">·</span>$688.57<span class="sep">·</span><span class="neg">−1.27%</span></div>
+    <div class="chip">QQQ<span class="sep">·</span>$626.53<span class="sep">·</span><span class="neg">−0.83%</span></div>
+    <div class="chip">IWM<span class="sep">·</span>$256.57<span class="sep">·</span><span class="neg">−1.26%</span></div>
+    <div class="chip">VIX<span class="sep">·</span><span class="na-val">N/A</span></div>
+    <div class="chip">US10Y<span class="sep">·</span>4.86%<span class="sep">·</span><span class="pos">−0.02%</span></div>
+    <div class="chip">US2Y<span class="sep">·</span>4.72%<span class="sep">·</span><span class="pos">−0.02%</span></div>
+    <div class="chip">EUR/USD<span class="sep">·</span>1.0743</div>
+    <div class="chip">GOLD<span class="sep">·</span>$3,679</div>
+    <div class="chip">WTI<span class="sep">·</span>$84.21<span class="sep">·</span><span class="pos">+0.75%</span></div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <!-- EDITOR'S BRIEF -->
+  <p class="editors-brief">
+    A hotter-than-expected November PPI print jolted markets on Tuesday, reviving bets on another Federal Reserve rate hike and sending the S&amp;P 500 down 1.3%. Nvidia's slide on fresh chip-export concerns deepened the technology-led selloff, while Bitcoin approached $45,000 as risk appetite retreated across asset classes. Investors now turn to today's November retail sales release for the next read on consumer resilience.
+  </p>
+
+  <!-- SECTION 1: MARKET DRIVERS -->
+  <div class="section">
+    <div class="watch-pill">⚡ WATCH</div>
+    <p class="section-label">Section 1</p>
+    <h2 class="section-title">Market Drivers</h2>
+    <div class="body-text">
+      <ul>
+        <li>Core producer prices came in hotter than expected in November, lifting CME FedWatch odds of a January rate hike to roughly 80% and triggering broad selling across equities and cryptocurrencies. (<a href="https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/" target="_blank">Vista P Global</a>)</li>
+        <li>Nvidia fell roughly 3.6% amid fresh anxiety over US semiconductor export restrictions and intensifying competition in artificial intelligence, dragging the technology complex broadly lower. (<a href="https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/" target="_blank">Motley Fool</a>)</li>
+        <li>Boeing declined approximately 5.4% while major bank shares slid — Visa fell 2.7%, JPMorgan 1.3%, Costco 2.4% — reflecting broad risk-off positioning. (<a href="https://rates.my/insights/us-stocks-today-15-december-2026" target="_blank">Rates.my</a>)</li>
+        <li>An early session Oracle earnings rally quickly faded as macro worries dominated, with the Dow Jones Industrial Average shedding 786 points, or 1.6%, by the close. (<a href="https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as" target="_blank">AroundPrague</a>)</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2: MACRO -->
+  <div class="section">
+    <p class="section-label">Section 2</p>
+    <h2 class="section-title">Macro</h2>
+    <div class="body-text">
+      <p>The Federal Reserve raised its benchmark rate to a 4.00–4.25% range on December 9 — its final meeting of the year — as inflation remained stuck above target. November's unexpectedly hot PPI print, released December 15, reinforced the case for further tightening: markets are now pricing near-80% odds of an additional hike in January 2027. November retail sales data are due today (December 16, 8:30 ET), offering the next gauge of consumer resilience entering the holiday stretch; consensus expects a flat reading after October's 0.2% advance.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 3: EQUITIES -->
+  <div class="section">
+    <p class="section-label">Section 3</p>
+    <h2 class="section-title">Equities</h2>
+    <div class="body-text">
+      <p>All three major US equity benchmarks posted notable losses on December 15. The S&amp;P 500 (SPY) fell 1.27% to close at $688.57, the Nasdaq-100 (QQQ) dropped 0.83% to $626.53, and small-caps (IWM) lost 1.26% to $256.57 — with pressure broad-based across sectors. Technology was the leading drag: Nvidia slid approximately 3.6% on semiconductor export control concerns, while Boeing declined roughly 5.4% as market participants rotated aggressively into cash.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4: FIXED INCOME -->
+  <div class="section">
+    <p class="section-label">Section 4</p>
+    <h2 class="section-title">Fixed Income</h2>
+    <div class="body-text">
+      <p>The 10-year Treasury yield stood at 4.86% and the 2-year at 4.72% as of December 14, putting the spread at a positive 14 basis points — a modestly normal, not inverted, curve. Yields declined slightly from the prior week (10Y was 4.88%, 2Y was 4.74% on December 11), but remain elevated versus 2025 levels and well above the neutral rate, reflecting the market's view that the Fed's tightening cycle has further to run. The Fed's December meeting minutes are due December 30.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 5: CURRENCIES -->
+  <div class="section">
+    <p class="section-label">Section 5</p>
+    <h2 class="section-title">Currencies</h2>
+    <div class="body-text">
+      <p>The euro trades at $1.0743 against the dollar as of this morning, while the yen sits at 162.04 per dollar — keeping USD/JPY near multi-year highs that reflect the wide US-Japan rate differential. A firm dollar, underpinned by mounting Fed rate-hike expectations, has weighed on gold and other commodity-linked currencies in recent sessions. Dollar strength continues to constrain euro upside amid a European growth outlook that lags the US.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 6: COMMODITIES -->
+  <div class="section">
+    <p class="section-label">Section 6</p>
+    <h2 class="section-title">Commodities</h2>
+    <div class="body-text">
+      <p>Spot gold stands at $3,679 per troy ounce, pulling back from the $3,700 handle as a hawkish Fed and a firm dollar restrain safe-haven demand. Oil prices remain under pressure from oversupply concerns, with WTI near $84 per barrel. A brief Monday rally driven by Houthi attacks on Saudi Arabian oil infrastructure faded quickly, as excess global supply expectations reasserted themselves and crude oil fell to four-month lows by Tuesday. (<a href="http://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset" target="_blank">Kitco</a>, <a href="https://squawknews.com/news/1065364-gold-surges-as-oil-prices-ease-due-to-oversupply-concerns-reducing-inflation-worries" target="_blank">Squawk News</a>)</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 7: DIGITAL ASSETS -->
+  <div class="section">
+    <p class="section-label">Section 7</p>
+    <h2 class="section-title">Digital Assets</h2>
+    <div class="body-text">
+      <p>Bitcoin fell toward $45,274 on December 15, extending a sharp pullback from above $61,000 at the start of the month, as sticky inflation data and a stronger dollar curbed risk appetite (24h: −0.93%). Ethereum gained slightly on the session, rising approximately 1.44% to around $1,403, though it remains well below its early-December levels. XRP continued a deepening correction, trading near $0.75 and below the $0.80 support level, with spot XRP ETFs recording approximately $36 million in monthly outflows. Sentiment is broadly bearish, tracking macro cross-currents; institutional demand persists with spot Bitcoin ETFs taking in a net $571 million for December 7–11, though retail positioning has retreated. (<a href="https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/" target="_blank">Motley Fool</a>)</p>
+      <p style="margin-top:10px;">On the regulatory front, the CFTC proposed in October 2026 to formally classify XRP and Stellar as digital commodities alongside Bitcoin and Ethereum, though the rules await finalization after a public comment period. The CLARITY Act, which would have resolved the broader SEC/CFTC jurisdiction split, stalled in the Senate in September. (<a href="https://en.coin-turk.com/sec-and-cftc-clarify-btc-and-xrp-as-commodities-but-spot-market-oversight-remains-unresolved/" target="_blank">Coin Turk</a>)</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 8: EARNINGS CALENDAR -->
+  <div class="section">
+    <p class="section-label">Section 8</p>
+    <h2 class="section-title">Earnings Calendar</h2>
+    <div class="body-text">
+      <p>Key reports in the next five trading days (Dec 16–22). Micron Technology is the week's bellwether — a memory and AI chip read-through that will be closely scrutinised given the semiconductor export restrictions weighing on sector sentiment.</p>
+      <table class="earnings-table">
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Ticker</th>
+            <th>Date</th>
+            <th>EPS Est.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jabil</td>
+            <td>JBL</td>
+            <td>Dec 16 (today)</td>
+            <td>$3.54</td>
+          </tr>
+          <tr>
+            <td>Lennar</td>
+            <td>LEN</td>
+            <td>Dec 16 (today)</td>
+            <td>$1.44</td>
+          </tr>
+          <tr>
+            <td>Micron Technology</td>
+            <td>MU</td>
+            <td>Dec 17</td>
+            <td>$38.01</td>
+          </tr>
+          <tr>
+            <td>Accenture</td>
+            <td>ACN</td>
+            <td>Dec 17</td>
+            <td>$3.90</td>
+          </tr>
+          <tr>
+            <td>Darden Restaurants</td>
+            <td>DRI</td>
+            <td>Dec 18</td>
+            <td>$2.26</td>
+          </tr>
+          <tr>
+            <td>Paychex</td>
+            <td>PAYX</td>
+            <td>Dec 22</td>
+            <td>$1.29</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div><!-- /.container -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-title">Market Quick Take &middot; Tuesday, 16 December 2026</span>
+      <span class="footer-disclaimer">For informational purposes only. Not investment advice.</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
