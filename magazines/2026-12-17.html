@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take · Thursday, 17 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text-primary: #1a2332;
+    --text-muted: #6b7280;
+    --accent-navy: #003366;
+    --border: #e5e7eb;
+    --positive: #16a34a;
+    --negative: #dc2626;
+    --watch-amber: #b45309;
+    --watch-bg: #fef3c7;
+    --snapshot-bg: #f1f5f9;
+    --footer-secondary: #9ca3af;
+    --body-text: #374151;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.8;
+    font-size: 15px;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid var(--accent-navy);
+    padding: 32px 0 20px;
+  }
+  .masthead h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--accent-navy);
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  .masthead .issue-date {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 8px;
+  }
+  .masthead-divider {
+    border: none;
+    border-bottom: 1px solid var(--border);
+    margin-top: 20px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: var(--snapshot-bg);
+    padding: 12px 0;
+    width: 100%;
+  }
+  .snapshot-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 6px;
+  }
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    padding: 0 10px 0 0;
+  }
+  .chip + .chip {
+    border-left: 1px solid var(--text-muted);
+    padding-left: 10px;
+  }
+  .pos { color: var(--positive); }
+  .neg { color: var(--negative); }
+  .na  { color: var(--text-muted); }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--body-text);
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid var(--accent-navy);
+    padding-left: 16px;
+    line-height: 1.8;
+  }
+
+  /* AT A GLANCE */
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--accent-navy);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .at-a-glance-list {
+    list-style: none;
+    padding: 0;
+  }
+  .at-a-glance-list li {
+    font-size: 15px;
+    color: var(--body-text);
+    line-height: 1.8;
+    padding: 1px 0;
+  }
+  .at-a-glance-list li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  /* SECTION DIVIDER */
+  .section-divider {
+    border: none;
+    border-bottom: 1px solid var(--border);
+    margin: 28px 0;
+  }
+
+  /* SECTION */
+  .section {
+    margin-bottom: 0;
+  }
+  .watch-pill {
+    display: inline-block;
+    background: var(--watch-bg);
+    color: var(--watch-amber);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    line-height: 1.25;
+  }
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--body-text);
+    line-height: 1.8;
+  }
+  .section-body p + p {
+    margin-top: 12px;
+  }
+  .section-body ul {
+    padding-left: 8px;
+    list-style: disc;
+    list-style-position: outside;
+    padding-left: 20px;
+  }
+  .section-body ul li {
+    margin-bottom: 6px;
+    line-height: 1.8;
+  }
+
+  /* TABLES */
+  .table-wrapper {
+    overflow-x: auto;
+    margin-top: 16px;
+    border-radius: 2px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 400;
+    min-width: 320px;
+  }
+  th {
+    text-align: left;
+    padding: 10px 14px;
+    background: var(--snapshot-bg);
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  td {
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--body-text);
+    vertical-align: top;
+  }
+  tr:last-child td {
+    border-bottom: none;
+  }
+  tr:hover td {
+    background: #f9fafb;
+  }
+
+  /* FOOTER */
+  .page-footer {
+    background: var(--snapshot-bg);
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer-left  { font-size: 12px; font-weight: 400; color: var(--text-muted); }
+  .footer-right { font-size: 12px; font-weight: 400; color: var(--footer-secondary); }
+
+  @media (max-width: 600px) {
+    .masthead h1   { font-size: 28px; }
+    .editors-brief { font-size: 16px; }
+    .section-title { font-size: 20px; }
+    .chip          { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <h1>MARKET QUICK TAKE</h1>
+    <p class="issue-date">Thursday, 17 December 2026</p>
+    <hr class="masthead-divider">
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <span class="chip">SPY · 696.15 · <span class="pos">+1.10%</span></span>
+    <span class="chip">QQQ · <span class="na">N/A</span></span>
+    <span class="chip">IWM · 258.54 · <span class="pos">+0.77%</span></span>
+    <span class="chip">VIX · <span class="na">N/A</span></span>
+    <span class="chip">US10Y · 4.84% · <span class="neg">−0.02 pp</span></span>
+    <span class="chip">US2Y · 4.67% · <span class="neg">−0.05 pp</span></span>
+    <span class="chip">EUR/USD · 1.0679</span>
+    <span class="chip">GOLD · $3,682</span>
+    <span class="chip">WTI · $78.34 · <span class="pos">+3.0%</span></span>
+    <span class="chip">BRENT · $86.18 · <span class="pos">+3.6%</span></span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <!-- EDITOR'S BRIEF -->
+  <p class="editors-brief">
+    Chip stocks powered a broad US equity rebound on Wednesday, with the S&amp;P 500 clinging to a slim 2026 gain after ending a five-session losing streak. Oil surged roughly 3% on renewed tanker-attack reports in the Gulf, while Bitcoin extended what analysts describe as its worst drawdown since 2015 and Ethereum shed more than 6%. Markets now turn to Thursday&#8217;s paired central bank announcements from the ECB and the Bank of England.
+  </p>
+
+  <!-- AT A GLANCE -->
+  <span class="section-label">At a Glance</span>
+  <ul class="at-a-glance-list">
+    <li><strong>Equities:</strong> SPY +1.10%, IWM +0.77%; AMD and Micron surged; European and Asian indices fell on the same session.</li>
+    <li><strong>Fixed Income:</strong> 10Y at 4.84%, 2Y at 4.67% (Dec 15 data); curve stays upward-sloping at +0.17 pp; HYG steady.</li>
+    <li><strong>Currencies:</strong> EUR/USD 1.0679, USD/JPY 162.16; dollar near 21-month high ahead of ECB and BoE decisions.</li>
+    <li><strong>Commodities:</strong> WTI +3.0% to $78.34, Brent +3.6% to $86.18 on tanker attacks; gold spot at $3,682.</li>
+    <li><strong>Digital Assets:</strong> Bitcoin near $44K in bear territory; ETH –6%+; stablecoin supply at multi-year low.</li>
+    <li><strong>Today:</strong> ECB deposit rate decision (13:15 GMT) and Bank of England rate decision (12:00 GMT).</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 1: MARKET DRIVERS -->
+  <div class="section">
+    <span class="section-label">Market Drivers</span>
+    <h2 class="section-title">What Drove Wednesday&#8217;s Session</h2>
+    <div class="section-body">
+      <ul>
+        <li>Semiconductor stocks led a sharp relief rally: AMD gained more than 9% and Micron rose over 7%, pulling the broader chip index up more than 5% on the day.</li>
+        <li>Oil jumped roughly 3% after reports of fresh attacks on tankers in the Persian Gulf, reviving Middle East supply-disruption concerns alongside a larger-than-expected drawdown in US crude inventories.</li>
+        <li>Banking stocks remained under pressure for a twelfth consecutive session, weighed by elevated long-end yields and mounting cybersecurity-exposure concerns across the sector.</li>
+        <li>The S&amp;P 500 managed to end with a narrow year-to-date gain of roughly 1.9%, recovering from a five-day slide that had briefly pushed the index below flat for 2026.</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 2: MACRO -->
+  <div class="section">
+    <span class="section-label">Macro</span>
+    <h2 class="section-title">Rates, Fed and Economic Backdrop</h2>
+    <div class="section-body">
+      <p>The Federal Reserve raised its benchmark rate to a 4.00%–4.25% target at its December 9 meeting, and market-implied odds pointed to an 85% probability of a further quarter-point increase in January, underscoring the view that monetary policy will remain restrictive well into 2027. With the 10-year Treasury near 4.84%, real rates sit in firmly contractionary territory.</p>
+      <p>US November retail sales data crossed the wire on Wednesday, adding to the picture of a resilient consumer even as higher borrowing costs begin to filter through discretionary spending. Treasury yields edged modestly higher as investors weighed the data alongside broader market moves, though the 10-year pulled back two basis points from the prior session by end of day.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 3: EQUITIES -->
+  <div class="section">
+    <span class="section-label">Equities</span>
+    <h2 class="section-title">US Chips Rally; Europe and Asia Retreat</h2>
+    <div class="section-body">
+      <p><strong>US:</strong> SPY closed at 696.15 (+1.10%) and IWM at 258.54 (+0.77%); QQQ data was not available from the primary feed. The session was defined by semiconductor strength — AMD surged more than 9% and Micron climbed over 7%. Banking stocks remained the notable laggard, extending a losing streak now in its twelfth day amid yield and cybersecurity headwinds.</p>
+      <p><strong>Europe:</strong> European equities fell on Wednesday. The STOXX 600 slipped roughly 0.9% to around 629, and Germany&#8217;s DAX declined approximately 1.3% to 25,061. FTSE 100 closing data could not be confirmed for this edition.</p>
+      <p><strong>Asia:</strong> Japanese markets closed mixed on Wednesday, with the Nikkei 225 edging 0.28% lower to 58,033. SoftBank Group surged 7.23%, providing a partial offset. Hang Seng closing data could not be confirmed.</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Index</th><th>Close</th><th>Change</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>STOXX 600</td><td>629</td><td class="neg">−0.9%</td></tr>
+            <tr><td>DAX</td><td>25,061</td><td class="neg">−1.3%</td></tr>
+            <tr><td>FTSE 100</td><td class="na">N/A</td><td class="na">N/A</td></tr>
+            <tr><td>Nikkei 225</td><td>58,033</td><td class="neg">−0.28%</td></tr>
+            <tr><td>Hang Seng</td><td class="na">N/A</td><td class="na">N/A</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 4: FIXED INCOME -->
+  <div class="section">
+    <span class="section-label">Fixed Income</span>
+    <h2 class="section-title">Curve Holds Positive; Credit Steady</h2>
+    <div class="section-body">
+      <p>As of December 15 (the most recent daily data available), the 10-year Treasury yield stood at 4.84%, two basis points lower than the prior session, while the 2-year note yielded 4.67%, down five basis points. The 10Y–2Y spread of +0.17 percentage points reflects a modestly upward-sloping curve, well away from inversion.</p>
+      <p>HYG, a fund of US high-yield corporate bonds, closed at 76.08 on December 16, essentially unchanged at +0.01%. Alongside a rising equity session, the near-flat reading points to stable credit risk conditions rather than repricing in company debt; the modest drag from higher Treasury yields appears contained rather than spreading into credit spreads.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 5: CURRENCIES -->
+  <div class="section">
+    <span class="section-label">Currencies</span>
+    <h2 class="section-title">Dollar Holds Near 21-Month High</h2>
+    <div class="section-body">
+      <p>The euro was last quoted at 1.0679 against the dollar, and the yen at 162.16 per dollar, both readings taken in early Thursday morning (UTC), ahead of back-to-back central bank announcements. The dollar has held firm near a 21-month high through December, sustained by a wide rate differential between the United States and both the eurozone and Japan. EUR/USD has been under persistent pressure as markets price in greater Fed willingness to hold rates higher for longer relative to other major central banks, whose rate cycles appear to be moving in a more cautious direction.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 6: COMMODITIES -->
+  <div class="section">
+    <span class="section-label">Commodities</span>
+    <h2 class="section-title">Oil Surges on Gulf Tanker Attacks</h2>
+    <div class="section-body">
+      <p>WTI crude settled at $78.34 on Wednesday, a gain of approximately 3%, reversing the prior session&#8217;s decline to four-month lows. Brent crude settled at $86.18, up 3.6%. Both benchmarks were driven by simultaneous factors: a reported surprise drawdown in US crude stockpiles and fresh attacks on tankers in the Persian Gulf, which rekindled fears over Strait of Hormuz supply disruptions.</p>
+      <p>Gold was last quoted at $3,681.52 per ounce (early Thursday spot), consistent with the recent trading range of roughly $3,640–$3,790 seen through December. Copper was last indicated at approximately $5.27 per pound based on a CFD reading, up around 0.5% from the prior session.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 7: DIGITAL ASSETS — WATCH -->
+  <div class="section">
+    <span class="watch-pill">⚡ WATCH</span>
+    <span class="section-label">Digital Assets</span>
+    <h2 class="section-title">Bitcoin Bear Market Deepens; ETH Falls 6%+</h2>
+    <div class="section-body">
+      <p>Bitcoin traded in the $44,000–$45,200 range on Wednesday, extending what analysts have characterised as the most severe bear market phase since 2015. Ethereum declined more than 6% to around $1,310, triggering the volatility watch threshold. XRP traded in the $0.72–$0.75 range. Year-end tax-loss harvesting, combined with broader equity market weakness earlier in the week, amplified selling pressure across digital assets.</p>
+      <p>Stablecoin supply contracted to its lowest level since 2025, reinforcing a broadly risk-off tone in the sector. On the institutional side, spot Bitcoin ETF outflows registered their worst monthly figure on record in November, though flows turned modestly positive in early December. Regulatory developments included new SEC proposals on broker-dealer custody rules for digital assets and an emerging framework for self-custodial wallet oversight; a legislative bill was also introduced that would require ETF issuers to hold underlying assets for 180 days through any blockchain fork. Sentiment: <strong>Bearish.</strong></p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 8: ECONOMIC CALENDAR -->
+  <div class="section">
+    <span class="section-label">Economic Calendar</span>
+    <h2 class="section-title">Thursday, 17 December 2026</h2>
+    <div class="section-body">
+      <p>Two significant central bank rate decisions fall today. The Bank of England announces at 12:00 GMT, with markets pricing a roughly 74% probability of a 25 basis-point increase to 4.25%. The European Central Bank publishes its deposit rate decision at 13:15 GMT, followed by a press conference at 13:45 GMT; a consensus of economists surveyed expects a 25 basis-point hike to 2.75%.</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Time (GMT)</th><th>Region</th><th>Event</th><th>Forecast</th><th>Previous</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12:00</td>
+              <td>United Kingdom</td>
+              <td>BoE Rate Decision</td>
+              <td>4.25%</td>
+              <td>4.00%</td>
+            </tr>
+            <tr>
+              <td>13:15</td>
+              <td>Eurozone</td>
+              <td>ECB Deposit Rate Decision</td>
+              <td>2.75%</td>
+              <td>2.50%</td>
+            </tr>
+            <tr>
+              <td>13:45</td>
+              <td>Eurozone</td>
+              <td>ECB Press Conference</td>
+              <td>–</td>
+              <td>–</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <!-- SECTION 9: EARNINGS RADAR -->
+  <div class="section">
+    <span class="section-label">Earnings Radar</span>
+    <h2 class="section-title">Next Five Trading Days</h2>
+    <div class="section-body">
+      <p>Several widely-followed names report today and over the coming sessions, with Micron Technology (MU) the most closely-watched given its role as a bellwether for memory chip demand.</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Company</th><th>Date</th><th>Expected Move</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Accenture (ACN) — pre-market</td><td>Dec 17</td><td>Est. EPS $3.90</td></tr>
+            <tr><td>General Mills (GIS) — pre-market</td><td>Dec 17</td><td>Est. EPS $0.95</td></tr>
+            <tr><td>CarMax (KMX) — pre-market</td><td>Dec 17</td><td>Est. EPS $0.40</td></tr>
+            <tr><td>Micron Technology (MU) — post-market</td><td>Dec 17</td><td>Est. EPS $38.22</td></tr>
+            <tr><td>Nike (NKE) — post-market</td><td>Dec 17</td><td>Est. EPS $0.36</td></tr>
+            <tr><td>Darden Restaurants (DRI) — pre-market</td><td>Dec 18</td><td>Est. EPS $2.26</td></tr>
+            <tr><td>Paychex (PAYX) — pre-market</td><td>Dec 22</td><td>Est. EPS $1.29</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<footer class="page-footer">
+  <div class="footer-inner">
+    <span class="footer-left">Market Quick Take · Thursday, 17 December 2026</span>
+    <span class="footer-right">For informational purposes only. Not investment advice.</span>
+  </div>
+</footer>
+
+</body>
+</html>
