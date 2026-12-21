@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Market Quick Take · Monday, 21 December 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text-primary: #1a2332;
+    --text-muted: #6b7280;
+    --accent-navy: #003366;
+    --border: #e5e7eb;
+    --positive: #16a34a;
+    --negative: #dc2626;
+    --watch-amber: #b45309;
+    --watch-bg: #fef3c7;
+    --snapshot-bg: #f1f5f9;
+    --footer-secondary: #9ca3af;
+    --body-text: #374151;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.8;
+    font-size: 15px;
+  }
+
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    border-top: 3px solid var(--accent-navy);
+    padding: 32px 0 20px;
+  }
+  .masthead h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--accent-navy);
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+  .masthead .issue-date {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 8px;
+  }
+  .masthead-divider {
+    border: none;
+    border-bottom: 1px solid var(--border);
+    margin-top: 20px;
+  }
+
+  /* SNAPSHOT BAR */
+  .snapshot-bar {
+    background: var(--snapshot-bg);
+    padding: 12px 0;
+    width: 100%;
+  }
+  .snapshot-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 6px;
+  }
+  .chip {
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--text-primary);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    padding: 0 10px 0 0;
+  }
+  .chip + .chip {
+    border-left: 1px solid var(--text-muted);
+    padding-left: 10px;
+  }
+  .pos { color: var(--positive); }
+  .neg { color: var(--negative); }
+  .na  { color: var(--text-muted); }
+
+  /* EDITOR'S BRIEF */
+  .editors-brief {
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--body-text);
+    max-width: 760px;
+    margin: 28px 0;
+    border-left: 3px solid var(--accent-navy);
+    padding-left: 16px;
+    line-height: 1.8;
+  }
+
+  /* AT A GLANCE */
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--accent-navy);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .at-a-glance-list {
+    list-style: none;
+    padding: 0;
+  }
+  .at-a-glance-list li {
+    font-size: 15px;
+    color: var(--body-text);
+    line-height: 1.8;
+    padding: 1px 0;
+  }
+  .at-a-glance-list li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  /* SECTION DIVIDER */
+  .section-divider {
+    border: none;
+    border-bottom: 1px solid var(--border);
+    margin: 28px 0;
+  }
+
+  /* SECTION */
+  .section {
+    margin-bottom: 0;
+  }
+  .watch-pill {
+    display: inline-block;
+    background: var(--watch-bg);
+    color: var(--watch-amber);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 2px 8px;
+    margin-bottom: 10px;
+    letter-spacing: 0.02em;
+  }
+  .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    line-height: 1.25;
+  }
+  .section-body {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--body-text);
+    line-height: 1.8;
+  }
+  .section-body p + p {
+    margin-top: 12px;
+  }
+  .section-body ul {
+    padding-left: 8px;
+    list-style: disc;
+    list-style-position: outside;
+    padding-left: 20px;
+  }
+  .section-body ul li {
+    margin-bottom: 6px;
+    line-height: 1.8;
+  }
+
+  /* TABLES */
+  .table-wrapper {
+    overflow-x: auto;
+    margin-top: 16px;
+    border-radius: 2px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 400;
+    min-width: 320px;
+  }
+  th {
+    text-align: left;
+    padding: 10px 14px;
+    background: var(--snapshot-bg);
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  td {
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--body-text);
+    vertical-align: top;
+  }
+  tr:last-child td {
+    border-bottom: none;
+  }
+  tr:hover td {
+    background: #f9fafb;
+  }
+
+  /* FOOTER */
+  .page-footer {
+    background: var(--snapshot-bg);
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+    padding: 20px 0;
+  }
+  .footer-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .footer-left  { font-size: 12px; font-weight: 400; color: var(--text-muted); }
+  .footer-right { font-size: 12px; font-weight: 400; color: var(--footer-secondary); }
+
+  @media (max-width: 600px) {
+    .masthead h1   { font-size: 28px; }
+    .editors-brief { font-size: 16px; }
+    .section-title { font-size: 20px; }
+    .chip          { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="container">
+  <div class="masthead">
+    <h1>MARKET QUICK TAKE</h1>
+    <p class="issue-date">Monday, 21 December 2026</p>
+    <hr class="masthead-divider">
+  </div>
+</div>
+
+<!-- SNAPSHOT BAR -->
+<div class="snapshot-bar">
+  <div class="snapshot-inner">
+    <span class="chip">SPY · 727.39 · <span class="pos">+1.47%</span></span>
+    <span class="chip">QQQ · 677.90 · <span class="pos">+1.57%</span></span>
+    <span class="chip">IWM · 266.81 · <span class="pos">+0.71%</span></span>
+    <span class="chip">VIX · 17.39 · <span class="neg">−14.67%</span></span>
+    <span class="chip">US10Y · 4.99% · <span class="pos">+0.09 pp</span></span>
+    <span class="chip">US2Y · 4.81% · <span class="pos">+0.10 pp</span></span>
+    <span class="chip">EUR/USD · 1.0684</span>
+    <span class="chip">GOLD · $3,651</span>
+    <span class="chip">WTI · $81.25 · <span class="neg">−0.32%</span></span>
+    <span class="chip">BRENT · $90.02 · <span class="pos">+0.40%</span></span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <p class="editors-brief">
+    US stocks closed the week on Friday with a broad, tech-led rally, as cybersecurity names surged on a wave of hacking incidents and consumer sentiment came in slightly above forecasts. Volatility eased back below 20, while oil stayed elevated on tanker attacks in the Middle East and a hot import-price reading kept the rates outlook in focus. This week&#8217;s main US inflation reading, PCE, is due on Wednesday.
+  </p>
+
+  <span class="section-label">At a Glance</span>
+  <ul class="at-a-glance-list">
+    <li><strong>Equities:</strong> SPY +1.47%, QQQ +1.57%, IWM +0.71% on Friday; cybersecurity stocks led a tech-led rally.</li>
+    <li><strong>Volatility:</strong> VIX closed at 17.39 on 18 Dec, down 14.67% and back below 20.</li>
+    <li><strong>Fixed Income:</strong> 10Y 4.99%, 2Y 4.81% (17 Dec data); curve +0.18 pp; HYG +0.26%.</li>
+    <li><strong>Currencies:</strong> EUR/USD 1.0684 and USD/JPY 161.80 on Monday morning; no daily change available.</li>
+    <li><strong>Commodities:</strong> WTI $81.25 (−0.32%), Brent $90.02 (+0.40%) on Friday; gold $3,651 on Monday morning.</li>
+    <li><strong>Digital Assets:</strong> Bitcoin $45,807 (−1.31%), Ether $1,518 (−1.64%) over 24 hours; sentiment bearish.</li>
+    <li><strong>Today:</strong> No major releases confirmed for today.</li>
+  </ul>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Market Drivers</span>
+    <h2 class="section-title">What Drove Friday&#8217;s Session</h2>
+    <div class="section-body">
+      <ul>
+        <li>A broad, tech-led rally: the S&amp;P 500 closed up 1.46% at 7,301.33, the Nasdaq Composite up 1.92% and the Dow up 1.23%, capping a three-day rebound. For the week the S&amp;P 500 gained 3.3% and the Nasdaq 5.5%.</li>
+        <li>Cybersecurity stocks led, with CrowdStrike, Palo Alto Networks and Zscaler rising sharply as hacking incidents disrupted networks and websites. The Nasdaq remains about 10% below its record amid worries over the AI trade and the rate outlook.</li>
+        <li>Energy stocks gained as oil stayed elevated after a rise in tanker attacks in the Middle East.</li>
+        <li>University of Michigan consumer sentiment rose to 56.4 in December, a little above consensus, though still near historic lows.</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Macro</span>
+    <h2 class="section-title">Rates and Backdrop</h2>
+    <div class="section-body">
+      <p>November import prices rose 0.8% against a forecast fall of 0.2%, and were up 9.7% from a year earlier, a hot reading for a market already pricing tighter policy. The Fed raised rates by 25 basis points earlier this month to 4%&#8211;4.25%, and investors expect further hikes next year. The PCE price index, the Fed&#8217;s preferred inflation gauge, is due on Wednesday.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Equities</span>
+    <h2 class="section-title">Equities</h2>
+    <div class="section-body">
+      <p><strong>US.</strong> The tracked ETFs all rose on 18 December: SPY gained 1.47% to 727.39, QQQ 1.57% to 677.90 and IWM 0.71% to 266.81, so large-cap tech outpaced small caps. Among individual stocks, Darden Restaurants rose about 6% after its results, while Micron fell more than 6% after guiding current-quarter revenue only narrowly above estimates.</p>
+      <p><strong>Europe.</strong> European shares closed higher: the STOXX 600 rose 1.13% to 643.73 and Germany&#8217;s DAX gained 1.14% to 25,462. The FTSE 100 close could not be confirmed.</p>
+      <p><strong>Asia.</strong> Japan&#8217;s Nikkei 225 gained 1.2% to 60,482.35, moving back above 60,000 on renewed AI optimism after Wall Street&#8217;s rally. Hong Kong&#8217;s Hang Seng rose 0.61% to 22,006.64.</p>
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Index</th><th>Close</th><th>Change</th></tr></thead>
+          <tbody>
+            <tr><td>STOXX 600</td><td>643.73</td><td><span class="pos">+1.13%</span></td></tr>
+            <tr><td>DAX</td><td>25,462</td><td><span class="pos">+1.14%</span></td></tr>
+            <tr><td>FTSE 100</td><td><span class="na">N/A</span></td><td><span class="na">N/A</span></td></tr>
+            <tr><td>Nikkei 225</td><td>60,482.35</td><td><span class="pos">+1.2%</span></td></tr>
+            <tr><td>Hang Seng</td><td>22,006.64</td><td><span class="pos">+0.61%</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Volatility</span>
+    <h2 class="section-title">VIX</h2>
+    <div class="section-body">
+      <p>The VIX closed at 17.39 on 18 December, down 14.67% from 20.38 the previous day. That puts it back below the 20 level that signals elevated fear, though it is not yet in the complacent zone below 15.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Fixed Income</span>
+    <h2 class="section-title">Yields and Credit</h2>
+    <div class="section-body">
+      <p>The latest available data are for 17 December, one session before Friday: the 10-year yield was 4.99% (+0.09 pp) and the 2-year 4.81% (+0.10 pp), leaving the 2s10s curve positively sloped at +0.18 pp, slightly flatter than the day before (+0.19 pp). The 10-year is hovering just under 5%.</p>
+      <p>HYG, a fund of US high-yield corporate bonds, closed at $76.04 on 18 December, up 0.26%. With equities rallying, the small gain points to no added worry about company debt.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Currencies</span>
+    <h2 class="section-title">FX</h2>
+    <div class="section-body">
+      <p>EUR/USD was at 1.0684 and USD/JPY at 161.80 on Monday morning (about 07:10 GMT). Daily changes were not available, so no move is described.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Commodities</span>
+    <h2 class="section-title">Oil, Gold and Copper</h2>
+    <div class="section-body">
+      <ul>
+        <li>WTI crude: settled at $81.25 a barrel on Friday, down 26 cents (−0.32%).</li>
+        <li>Brent crude: settled at $90.02, up 36 cents (+0.40%). Oil remains supported by Iranian attacks on tankers in the Middle East, after rising more than 4% the previous session; both benchmarks gained more than 5% over the week.</li>
+        <li>Copper: $5.38 per pound on 18 December, down 0.53%.</li>
+        <li>Gold: spot at $3,651 on Monday morning; the daily change was not available.</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Digital Assets</span>
+    <h2 class="section-title">Crypto</h2>
+    <div class="section-body">
+      <p>On Monday morning (about 07:10 GMT) Bitcoin traded at $45,807 (−1.31% over 24 hours), Ether at $1,518 (−1.64%) and XRP at $0.7695 (−1.43%). No crypto news published between Friday and Sunday could be confirmed, so no reason for the moves is given. Sentiment: bearish, with all three majors lower and Bitcoin still well below its recent highs.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Economic Calendar</span>
+    <h2 class="section-title">Today&#8217;s Releases</h2>
+    <div class="section-body">
+      <p>No major releases confirmed for today.</p>
+    </div>
+  </div>
+
+  <hr class="section-divider">
+
+  <div class="section">
+    <span class="section-label">Earnings Calendar</span>
+    <h2 class="section-title">Next 5 Trading Days</h2>
+    <div class="section-body">
+      <div class="table-wrapper">
+        <table>
+          <thead><tr><th>Company</th><th>Date</th><th>Est. EPS</th></tr></thead>
+          <tbody>
+            <tr><td>GDEV (GDEV) · timing n/a</td><td>21 Dec</td><td>$1.33</td></tr>
+            <tr><td>RF Industries (RFIL) · post-market</td><td>21 Dec</td><td>$0.18</td></tr>
+            <tr><td>Paychex (PAYX) · pre-market</td><td>22 Dec</td><td>$1.29</td></tr>
+            <tr><td>KB Home (KBH) · post-market</td><td>22 Dec</td><td>$1.19</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="page-footer">
+  <div class="footer-inner">
+    <span class="footer-left">Market Quick Take · Monday, 21 December 2026</span>
+    <span class="footer-right">For informational purposes only. Not investment advice.</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -13,3 +13,13 @@
 | 2026-12-18 | medium | Economic Calendar | No confirmed event; Friday items already published at 07:09 UTC | schedule time, thin sources | open |
 | 2026-12-18 | medium | Equities | TOP_GAINERS_LOSERS only penny stocks; no AV movers | connector output unusable | open |
 | 2026-12-18 | medium | Cross-check | StreetStats had no post-close 17 Dec copy; cnbc.com WebFetch blocked | host blocked | open |
+| 2026-12-21 | medium | Equities | FTSE 100 N/A; two pages disagreed on close | outlets disagree | open |
+| 2026-12-21 | medium | Equities | DAX 25,462 +1.14% single-source; checker saw 25,464.88 +1.15% | single-source figure | open |
+| 2026-12-21 | medium | Fixed Income | 10Y/2Y are 17 Dec data; Friday direction omitted (outlets disagree) | data source lagging | open |
+| 2026-12-21 | medium | Commodities | WTI/Brent Friday settlements from one search summary; checker could not re-confirm | single-source figure | open |
+| 2026-12-21 | medium | Volatility | FRED VIX fetch blocked (Access Denied); VIX 17.39 taken from news and cross-checked | host blocked | fixed |
+| 2026-12-21 | medium | Equities | TOP_GAINERS_LOSERS returned only penny/warrant tickers; movers from news | connector returned unusable data | open |
+| 2026-12-21 | medium | Economic Calendar | No Monday releases confirmed | calendar source empty | open |
+| 2026-12-21 | medium | Digital Assets | No crypto news inside the window; no narrative given | news outside window | open |
+| 2026-12-21 | medium | Currencies/Commodities | No daily change for EUR/USD, USD/JPY, gold | AV spot only | open |
+| 2026-12-21 | low | Earnings | Rows out of date order | wording/format | fixed |
