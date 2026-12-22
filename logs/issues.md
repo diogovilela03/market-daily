@@ -23,3 +23,11 @@
 | 2026-12-21 | medium | Digital Assets | No crypto news inside the window; no narrative given | news outside window | open |
 | 2026-12-21 | medium | Currencies/Commodities | No daily change for EUR/USD, USD/JPY, gold | AV spot only | open |
 | 2026-12-21 | low | Earnings | Rows out of date order | wording/format | fixed |
+| 2026-12-22 | high | Equities/Drivers | "Tech led" claim contradicted QQQ being the smallest gain; unverified Senate chip-bill bullet | narrative from news vs figures; story dates unclear | fixed |
+| 2026-12-22 | high | Snapshot/Fixed Income | VIX and yields are 18 Dec data, shown undated in chips | data source lagging (FRED/AV latest 18 Dec) | fixed |
+| 2026-12-22 | medium | Commodities | WTI stale (15 Dec); no Brent or copper settlement; oil reason unconfirmed by checker | AV WTI lagging; no dated settlement found | open |
+| 2026-12-22 | medium | Equities | STOXX 600 and FTSE 100 N/A; DAX/Hang Seng approximate | outlets disagree / no dated close | open |
+| 2026-12-22 | medium | Currencies/Commodities | No daily change for EUR/USD, USD/JPY, gold | AV spot only | open |
+| 2026-12-22 | medium | Economic Calendar | Forecast/previous all "–"; UK GDP time unknown | no page confirmed within 7 days; time zone unstated | open |
+| 2026-12-22 | medium | Equities | TOP_GAINERS_LOSERS returned only warrants/penny tickers; movers from news | connector returned unusable data | open |
+| 2026-12-22 | medium | Digital Assets | Only one in-window crypto story; no ETF/regulation news | news outside window | open |
