@@ -31,3 +31,14 @@
 | 2026-12-22 | medium | Economic Calendar | Forecast/previous all "–"; UK GDP time unknown | no page confirmed within 7 days; time zone unstated | open |
 | 2026-12-22 | medium | Equities | TOP_GAINERS_LOSERS returned only warrants/penny tickers; movers from news | connector returned unusable data | open |
 | 2026-12-22 | medium | Digital Assets | Only one in-window crypto story; no ETF/regulation news | news outside window | open |
+| 2026-12-23 | high | Digital Assets | Text said BTC reclaimed $47,500 while price was $47,307 | rounded text | fixed |
+| 2026-12-23 | high | Economic Calendar | Jobless claims date (Wed vs Thu) unverified | outlets disagree | fixed (removed) |
+| 2026-12-23 | high | Equities | Nikkei move attributed to US chip curbs, timing inconsistent | wrong causal link | fixed |
+| 2026-12-23 | high | Macro | Disputed PCE m/m forecast stated in prose | sources conflict | fixed |
+| 2026-12-23 | medium | Market Drivers | Checker could not confirm chip-curb/Nvidia/oil drivers via search; page sources read directly | search lag | open |
+| 2026-12-23 | medium | Volatility/Fixed Income | VIX and yields are 21 Dec data, 22 Dec not yet published | data source lagging | open |
+| 2026-12-23 | medium | Equities | STOXX 600, FTSE 100, Hang Seng N/A; no stock movers | outlets disagree / not found | open |
+| 2026-12-23 | medium | Commodities | Gold live spot, no % change; WTI/Brent single source (AV WTI stale 15 Dec); copper single CFD source | connector/source limits | open |
+| 2026-12-23 | medium | Calendar | Forecasts for durable goods and all Previous shown as – ; earnings list thin | sources conflict / connector fields | open |
+| 2026-12-23 | medium | Cross-check | StreetStats unusable (no post-close timestamp, conflicting figures) | source | open |
+| 2026-12-23 | medium | Digital Assets | No fresh ETF/regulatory news | only same-day newsletter | open |
