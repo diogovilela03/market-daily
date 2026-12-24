@@ -42,3 +42,12 @@
 | 2026-12-23 | medium | Calendar | Forecasts for durable goods and all Previous shown as – ; earnings list thin | sources conflict / connector fields | open |
 | 2026-12-23 | medium | Cross-check | StreetStats unusable (no post-close timestamp, conflicting figures) | source | open |
 | 2026-12-23 | medium | Digital Assets | No fresh ETF/regulatory news | only same-day newsletter | open |
+| 2026-12-24 | medium | Equities | STOXX 600, DAX, FTSE 100, Hang Seng N/A | outlets disagree on closes | open |
+| 2026-12-24 | medium | Commodities | Copper omitted; WTI and gold shown without % change (AV WTI/yields/VIX one session stale, gold live spot) | data source lagging / prior settlement mismatch | open |
+| 2026-12-24 | medium | Fixed Income / Volatility | 10Y, 2Y and VIX dated 22 Dec, not 23 Dec | data source lagging | open |
+| 2026-12-24 | medium | Calendar | No release confirmed for today; continuing claims conflicting | sources conflict | open |
+| 2026-12-24 | medium | Earnings | Only small caps, no timing/EPS for several | AV calendar thin | open |
+| 2026-12-24 | medium | Digital Assets | No confirmed driver | no story in window | open |
+| 2026-12-24 | medium | Cross-check | StreetStats copy intraday; ignored | source | open |
+| 2026-12-24 | high | Market Drivers | Checker could not independently confirm trade truce/oil reason via search (page sources fetched directly and match) | search index lagging | open |
+| 2026-12-24 | high | Market Drivers | "S&P up 7% in six sessions" doubtful | single source | fixed (removed) |
