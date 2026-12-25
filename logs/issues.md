@@ -51,3 +51,12 @@
 | 2026-12-24 | medium | Cross-check | StreetStats copy intraday; ignored | source | open |
 | 2026-12-24 | high | Market Drivers | Checker could not independently confirm trade truce/oil reason via search (page sources fetched directly and match) | search index lagging | open |
 | 2026-12-24 | high | Market Drivers | "S&P up 7% in six sessions" doubtful | single source | fixed (removed) |
+| 2026-12-25 | high | Commodities | Brent +0.2% doubted by checker (settle sources weak) | outlets disagree / small sites only | fixed (% change set to N/A) |
+| 2026-12-25 | high | Market Drivers | Chip export bill signing claim not confirmed by checker | conflicting reports | fixed (removed) |
+| 2026-12-25 | medium | Fixed Income / Volatility | 10Y, 2Y dated 22 Dec, VIX dated 23 Dec | data source lagging | open |
+| 2026-12-25 | medium | Commodities | WTI AV stale (22 Dec); WTI/Brent settles from small sites; gold and copper no % change | data source lagging / weak sources | open |
+| 2026-12-25 | medium | Equities | DAX closed; STOXX/FTSE closes vary slightly across outlets; no dated individual stock movers | holiday / outlets disagree | open |
+| 2026-12-25 | medium | Calendar / Earnings | No release confirmed; earnings only small caps, EPS/timing missing | holiday / AV calendar thin | open |
+| 2026-12-25 | medium | Digital Assets | No confirmed price driver | no story in window | open |
+| 2026-12-25 | medium | Cross-check | StreetStats had no dated post-close copy; not usable | source | open |
+| 2026-12-25 | low | Data | QQQ quote empty once; retry worked | connector call empty | fixed |
