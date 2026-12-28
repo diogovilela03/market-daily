@@ -60,3 +60,11 @@
 | 2026-12-25 | medium | Digital Assets | No confirmed price driver | no story in window | open |
 | 2026-12-25 | medium | Cross-check | StreetStats had no dated post-close copy; not usable | source | open |
 | 2026-12-25 | low | Data | QQQ quote empty once; retry worked | connector call empty | fixed |
+| 2026-12-28 | high | Equities | Hang Seng change shown +0.40% vs +0.46% (104 pts on 22,594); unconfirmed "fifth straight" claim | rounded source figure | fixed |
+| 2026-12-28 | medium | Equities | STOXX 600 and FTSE 100 closes N/A; sources conflicted (1.2% vs 0.24%), FTSE only intraday | outlets disagree | open |
+| 2026-12-28 | medium | Volatility | VIX is 23 Dec close; 24 Dec not yet in data feed | data source lagging | open |
+| 2026-12-28 | medium | Fixed Income | 10Y/2Y dated 22 Dec; no last-session move | data source lagging | open |
+| 2026-12-28 | medium | Commodities | Gold is Monday spot with no % change; AV WTI lagged (22 Dec), news settlement used | data source lagging | open |
+| 2026-12-28 | medium | Calendar / Earnings | Forecast/previous "–" (sources conflicted); earnings timing and most EPS missing | sparse feeds | open |
+| 2026-12-28 | low | Data | QQQ quote empty once; retry worked | connector call empty | fixed |
+| 2026-12-28 | low | Cross-check | StreetStats only had 23 Dec pre-close copy; ignored (S&P and 10Y matched) | source | open |
