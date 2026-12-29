@@ -68,3 +68,11 @@
 | 2026-12-28 | medium | Calendar / Earnings | Forecast/previous "–" (sources conflicted); earnings timing and most EPS missing | sparse feeds | open |
 | 2026-12-28 | low | Data | QQQ quote empty once; retry worked | connector call empty | fixed |
 | 2026-12-28 | low | Cross-check | StreetStats only had 23 Dec pre-close copy; ignored (S&P and 10Y matched) | source | open |
+| 2026-12-29 | medium | Fixed Income / Volatility | VIX, 10Y, 2Y dated 24 Dec, not 28 Dec | data source lagging | open |
+| 2026-12-29 | medium | Commodities | Gold: live spot only, no last-session close/change; WTI from news (AV stale 22 Dec) | AV spot-only endpoint; data source lagging | open |
+| 2026-12-29 | medium | Equities | STOXX 600/DAX levels, FTSE 100, Hang Seng close N/A; Nikkei single source | outlets disagree / single source | open |
+| 2026-12-29 | medium | Economic Calendar | Case-Shiller forecast/previous "–"; calendar page returned no rows | connector/page empty | open |
+| 2026-12-29 | medium | Earnings Calendar | AV response too large, many rows missing estimate/timing | connector response size | open |
+| 2026-12-29 | medium | Cross-check | StreetStats only intraday copies, ignored | copy made during session | open |
+| 2026-12-29 | high | Market Drivers | Checker could not confirm Cuba strike or chip-bill story via its searches; both stated by multiple news pages read directly | checker search coverage; wording softened | fixed |
+| 2026-12-29 | high | Market Drivers/Equities | Index (−0.16%) vs ETF (−0.22%) moves looked inconsistent | different instruments | fixed (note added) |
