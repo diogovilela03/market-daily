@@ -76,3 +76,12 @@
 | 2026-12-29 | medium | Cross-check | StreetStats only intraday copies, ignored | copy made during session | open |
 | 2026-12-29 | high | Market Drivers | Checker could not confirm Cuba strike or chip-bill story via its searches; both stated by multiple news pages read directly | checker search coverage; wording softened | fixed |
 | 2026-12-29 | high | Market Drivers/Equities | Index (−0.16%) vs ETF (−0.22%) moves looked inconsistent | different instruments | fixed (note added) |
+| 2026-12-30 | high | Volatility / snapshot | VIX shown is the 28 Dec close (15.43); 29 Dec close not available from the free source | FRED data lags one session | fixed (dated on page) |
+| 2026-12-30 | high | Fixed Income / snapshot | 10Y/2Y are 28 Dec data, one session behind | Alpha Vantage lagging | fixed (dated on page) |
+| 2026-12-30 | medium | Commodities | WTI AV call dated 22 Dec; WTI/Brent taken from news settlement (checker could not re-confirm) | data source lagging | open |
+| 2026-12-30 | medium | Equities | Hang Seng N/A: only small sites | no established outlet | open |
+| 2026-12-30 | medium | Equities | Europe/Nikkei closes from follow-up searches; checker could not re-confirm | search index lagging, outlets disagree on DAX | open |
+| 2026-12-30 | medium | Commodities | Gold has no daily change (live spot only); copper omitted (sources conflict) | connector limit / outlets disagree | open |
+| 2026-12-30 | medium | Equities / Digital Assets | No stock movers confirmed; no crypto news dated 29 Dec | sources empty | open |
+| 2026-12-30 | medium | Economic Calendar | Chicago PMI forecast and FOMC minutes figures shown as – | outlets disagree | open |
+| 2026-12-30 | low | Macro | Unsourced claim that the Fed raised rates removed | unverified | fixed |
