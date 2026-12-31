@@ -85,3 +85,13 @@
 | 2026-12-30 | medium | Equities / Digital Assets | No stock movers confirmed; no crypto news dated 29 Dec | sources empty | open |
 | 2026-12-30 | medium | Economic Calendar | Chicago PMI forecast and FOMC minutes figures shown as – | outlets disagree | open |
 | 2026-12-30 | low | Macro | Unsourced claim that the Fed raised rates removed | unverified | fixed |
+| 2026-12-31 | medium | Fixed Income / Volatility | 10Y, 2Y and VIX dated 29 Dec, one day behind the last session | data source lagging | open |
+| 2026-12-31 | medium | Commodities | WTI % change N/A: news % disagrees with AV 29 Dec value (80.90) | data source lagging / outlets disagree | open |
+| 2026-12-31 | medium | Commodities | Gold is a live reading with no % change; copper omitted (no confirmed 30 Dec figure) | source gives live spot only / outlets disagree | open |
+| 2026-12-31 | medium | Equities | FTSE 100 N/A (single source); individual stock movers left out (no closing %) | only one source found | open |
+| 2026-12-31 | medium | Earnings Calendar | List may be incomplete: full CSV blocked (cdn.alphavantage.co 403) | host blocked by network settings | open |
+| 2026-12-31 | medium | Economic Calendar | Jobless claims forecast shown as – | outlets disagree (185K/187K/188K) | open |
+| 2026-12-31 | medium | Cross-check | StreetStats returned no post-close copy | search returned nothing usable | open |
+| 2026-12-31 | high | Digital Assets | BTC "down 47%" from peak did not match price (≈40%) | stale/mismatched source figure | fixed |
+| 2026-12-31 | high | Brief | "Final full trading day of the year" wording wrong | wording error | fixed |
+| 2026-12-31 | medium | Market Drivers | Checker could not confirm 30 Dec drivers/oil reason via search (CNBC pages read directly) | search index lagging | open |
