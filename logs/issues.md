@@ -95,3 +95,11 @@
 | 2026-12-31 | high | Digital Assets | BTC "down 47%" from peak did not match price (≈40%) | stale/mismatched source figure | fixed |
 | 2026-12-31 | high | Brief | "Final full trading day of the year" wording wrong | wording error | fixed |
 | 2026-12-31 | medium | Market Drivers | Checker could not confirm 30 Dec drivers/oil reason via search (CNBC pages read directly) | search index lagging | open |
+| 2027-01-01 | high | Commodities | Brent % change not reconcilable (news +7% vs prior issue implying +3.8%); shown without % | outlets disagree / different contract | fixed (N/A) |
+| 2027-01-01 | medium | Fixed Income | 10Y/2Y dated 30 Dec, not last session; news says yields rose 31 Dec, direction left out | data source lagging | open |
+| 2027-01-01 | medium | Volatility | VIX is 30 Dec close; 31 Dec not yet published | FRED lag | open |
+| 2027-01-01 | medium | Commodities | WTI from news (AV dated 29 Dec); gold spot has no % change; copper price omitted | data source lagging / no confirmed settlement | open |
+| 2027-01-01 | medium | Equities | FTSE 100 N/A (levels disagree); STOXX 600 from small sites, fetch of tafs.uz/archyde.com blocked; movers omitted | outlets disagree / host blocked | open |
+| 2027-01-01 | medium | Earnings | AV response truncated (973 of 2880 lines), list may be incomplete | connector response truncated | open |
+| 2027-01-01 | low | Cross-check | StreetStats had no usable post-close copy | source lagging | open |
+| 2027-01-01 | medium | Calendar | No events confirmed for 1 Jan (holiday); calendar search returned old pages | holiday / search index | open |
